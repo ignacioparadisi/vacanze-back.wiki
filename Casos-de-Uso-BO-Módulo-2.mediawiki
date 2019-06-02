@@ -1,0 +1,138 @@
+=='''Modulo 2: Módulo para la gestión de roles y usuario.'''==
+
+==='''Va_CU_BO_02_01: Crear Usuario'''===
+{| 
+!Caso de uso
+|Crear Usuario
+|- 
+!Código
+|Va_CU_BO_02_01
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe estar registrado y haber iniciado sesión en el sistema..
+*2. El usuario debe tener un rol de "administrador"
+|-
+!Condición Final del Éxito
+|El usuario crea un nuevo usuario con éxito.
+|-
+!Condición Final de Fallo
+|El usuario no pudo crear un nuevo usuario.
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|e presiona la opción del menú “Crear usuario”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario entra a la sección para crear un nuevo usuario.
+*2. El sistema muestra los campos necesarios a llenar.
+*3. El usuario llena los datos del usuario a crear.
+*4. El usuario asigna los roles correspondientes
+*5. El usuario presiona el botón "Crear usuario"
+*6. El sistema muestra el mensaje de “Usuario creado”
+*7. El sistema recarga la pagina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. Si el usuario introduce caracteres y/o formatos inválidos en los campos se muestra un mensaje de error y no se guardan los cambios.
+|-
+|-
+
+|}
+
+==='''Va_CU_BO_02_02: Modificación del perfil del usuario'''===
+{| 
+!Caso de uso
+|Modificación del perfil del usuario
+|- 
+!Código
+|Va_CU_BO_02_02
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe estar registrado y haber iniciado sesión en el sistema..
+|-
+!Condición Final del Éxito
+|El usuario actualiza sus datos con éxito.
+|-
+!Condición Final de Fallo
+|El usuario no puede actualizar sus datos.
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|El usuario presiona el botón “Guardar cambios”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario entra a la sección para gestionar su perfil e iniciar el proceso.
+*2. El sistema muestra los datos del usuario.
+*3. El usuario modifica los datos específicos de su interés
+*4. El sistema muestra el mensaje de “Usuario editado”
+*5. El sistema muestra la información actualizada
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. Si el usuario introduce caracteres y/o formatos inválidos en los campos se muestra un mensaje de error y no se guardan los cambios.
+|-
+|-
+
+|}
+
+
+
+==='''VA_CU_BO_02_03: Modificar Usuario'''===
+{| 
+!Caso de uso
+|Modificar Usuario
+|- 
+!Código
+|VA_CU_BO_02_03
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe estar registrado y haber iniciado sesión en el sistema..
+*2. El usuario debe tener un rol de "administrador"
+|-
+!Condición Final del Éxito
+|El usuario modifica un usuario con éxito.
+|-
+!Condición Final de Fallo
+|El usuario no pudo modificar el usuario.
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|e presiona el botón de “Crear usuario" del menú de la izquierda.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario entra a la ventana de creación de usuario.
+*2. El usuario selecciona el botón de "Editar" del usuario que desea modificar de la lista.
+*3. El usuario modifica los datos del usuario seleccionado.
+*4. El usuario presiona el botón "Guardar"
+*5. El sistema muestra el mensaje de exito
+*6. El sistema redirecciona a la ventana de creación de usuario
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. Si el usuario introduce caracteres y/o formatos inválidos en los campos se muestra un mensaje de error y no se guardan los cambios.
+|-
+|-
+
+|}
