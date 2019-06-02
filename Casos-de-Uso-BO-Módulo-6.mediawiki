@@ -78,14 +78,14 @@
 |-
 |colspan="2"|
 #El administrador de hoteles selecciona la opción “Eliminar hotel”.
-#El sistema pide al usuario confirmar la acción.
+#El sistema pide al administrador confirmar la acción.
 #El administrador selecciona la opción “Confirmar”.
 #El sistema presenta un mensaje de eliminación completada.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1. El usuario selecciona la opción “Cancelar” y es devuelto a la pantalla de administración de hoteles.<br/>
+2.1. El administrador selecciona la opción “Cancelar” y es devuelto a la pantalla de administración de hoteles.<br/>
 3.1. Si ocurre un error eliminando, el sistema presenta un mensaje.<br/>
 |-
 |}
