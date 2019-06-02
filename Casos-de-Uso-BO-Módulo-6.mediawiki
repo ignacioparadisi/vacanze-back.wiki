@@ -1,0 +1,44 @@
+==Módulo 6 (BO)==
+=== Módulo para la gestión de hoteles por ciudad ===
+
+{|
+!Caso de Uso
+|VA_CU_BO_06_01 (Registrar Hotel)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Se debe haber iniciado sesión como administrador.
+#Se tienen los datos de un nuevo hotel que se quiere registrar en el sistema
+|-
+!Condición Final del Éxito
+|Se almacena la información del hotel en la base de datos y el administrador de hoteles recibe un mensaje diciendo “Hotel registrado” incluyendo el código y el nombre del mismo.
+|-
+!Condición Final de Fallo
+|El administrador recibe un mensaje diciendo “Error al registrar hotel” incluyendo cada error.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El administrador selecciona la opción de “registrar hotel”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El administrador de hoteles selecciona la opción “registrar hotel”.
+#El sistema presenta un formulario para introducir los datos del hotel, con dos opciones “guardar” y “cancelar”.
+#El administrador llena los campos del formulario.
+#El administrador selecciona la opción “guardar”.
+#El sistema valida los datos recibidos y los almacena.
+#El sistema presenta un mensaje de registro completado.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1. El usuario selecciona la opción “cancelar” y es devuelto a la pantalla de administración de hoteles.<br/>
+6.1. Si hay errores el sistema presenta un mensaje por cada error con su causa.<br/>
+6.2. El administrador modifica los campos incorrectos.<br/>
+6.3. El sistema se vuelve al paso 5.
+|-
+
