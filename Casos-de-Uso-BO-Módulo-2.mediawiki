@@ -1,6 +1,6 @@
 =='''Modulo 2: Módulo para la gestión de roles y usuario.'''==
 
-==='''Va_CU_BO_02_01: Crear Usuario'''===
+==='''Va_CU_BO_02_01: Crear Usuario Empleado'''===
 {| 
 !Caso de uso
 |Crear Usuario Empleado
@@ -34,12 +34,12 @@
 *3. El usuario asigna los roles correspondientes.
 *4. El usuario llena los datos del usuario a crear.
 *5. El usuario presiona el botón "Registrar".
-*6. El sistema muestra el mensaje de éxito con el mensaje “Usuario creado satisfactoriamente”.
-*7. El sistema recarga la pagina para mostrar el nuevo usuario.
+*6. El sistema muestra el mensaje de éxito con el mensaje “Usuario creado satisfactoriamente”. El caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+*1.1. El usuario pulsa "Cancelar". El caso de uso termina.
 *4.1. Si el usuario no selecciona ningún rol se muestra un mensaje de error debajo del campo.
 *4.2. Si el usuario deja el campo de nombre en blanco se muestra un mensaje de error debajo del campo.
 *4.3. Si el usuario deja el campo de apellido en blanco se muestra un mensaje de error debajo del campo.
@@ -50,63 +50,61 @@
 
 |}
 
-==='''Va_CU_BO_02_01: Crear Usuario'''===
+==='''Va_CU_BO_02_01: Crear Usuario Cliente'''===
 {| 
 !Caso de uso
-|Crear Usuario Empleado
+|Crear Usuario Cliente
 |- 
 !Código
-|Va_CU_BO_02_01
+|Va_CU_BO_02_02
 |- 
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-*1. El usuario debe estar registrado y haber iniciado sesión en el sistema..
-*2. El usuario debe tener un rol de "administrador"
+*1. El usuario debe estar situado en la página de login
 |-
 !Condición Final del Éxito
-|El usuario crea un nuevo usuario con éxito.
+|El cliente crea un nuevo usuario con éxito.
 |-
 !Condición Final de Fallo
-|El usuario no pudo crear un nuevo usuario.
+|El cliente no pudo crear su nuevo usuario.
 |-
 !Actor Primario
-|Usuario del sistema.
+|Cliente del sistema.
 |-
 !Disparador
-|Se presiona el botón con el sigo '+' para agregar.
+|Se presiona el botón de registro.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-*1. El usuario entra a la sección para crear un nuevo usuario.
+*1. El usuario entra a la sección de registro.
 *2. El sistema muestra los campos necesarios a llenar.
-*3. El usuario asigna los roles correspondientes.
-*4. El usuario llena los datos del usuario a crear.
-*5. El usuario presiona el botón "Registrar".
-*6. El sistema muestra el mensaje de éxito con el mensaje “Usuario creado satisfactoriamente”.
-*7. El sistema recarga la pagina para mostrar el nuevo usuario.
+*3. El usuario llena los datos del usuario a crear.
+*4. El usuario presiona el botón "Registrar".
+*5. El sistema muestra el mensaje de éxito con el mensaje “Usuario creado satisfactoriamente”. El caso de uso termina
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*4.1. Si el usuario no selecciona ningún rol se muestra un mensaje de error debajo del campo.
-*4.2. Si el usuario deja el campo de nombre en blanco se muestra un mensaje de error debajo del campo.
-*4.3. Si el usuario deja el campo de apellido en blanco se muestra un mensaje de error debajo del campo.
-*4.4. Si el usuario deja el campo de cédula de identidad en blanco o se ingresa un carácter no numérico se muestra un mensaje de error debajo del campo.
-*4.5. Si el usuario deja el campo de campo de correo electrónico en blanco o introduce un formato inválido, se muestra un mensaje de error debajo del campo.
+*4.1. Si el usuario deja el campo de nombre en blanco se muestra un mensaje de error debajo del campo.
+*4.2. Si el usuario deja el campo de apellido en blanco se muestra un mensaje de error debajo del campo.
+*4.3. Si el usuario deja el campo de cédula de identidad en blanco o se ingresa un carácter no numérico se muestra un mensaje de error debajo del campo.
+*4.4. Si el usuario deja el campo de correo electrónico en blanco o introduce un formato inválido, se muestra un mensaje de error debajo del campo.
+*4.5. Si el usuario deja el campo de contraseña en blanco o es menor a 8 caracteres, se muestra aun mensaje de error debajo del campo.
+*4.6 Si el usuario deja el campo de confirmar contraseña en blanco o la confirmación de la contraseña no es igual a la contraseña, se muestra un mensaje de error debajo del campo.
 |-
 |-
 
 |}
 
-==='''Va_CU_BO_02_02: Modificación del perfil del usuario'''===
+==='''Va_CU_BO_02_03: Modificación del perfil del usuario'''===
 {| 
 !Caso de uso
 |Modificación del perfil del usuario
 |- 
 !Código
-|Va_CU_BO_02_02
+|Va_CU_BO_02_03
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -146,13 +144,13 @@
 
 
 
-==='''VA_CU_BO_02_03: Modificar Usuario'''===
+==='''VA_CU_BO_02_04: Modificar Usuario'''===
 {| 
 !Caso de uso
 |Modificar Usuario
 |- 
 !Código
-|VA_CU_BO_02_03
+|VA_CU_BO_02_04
 |- 
 !colspan="2"|Precondiciones
 |-
