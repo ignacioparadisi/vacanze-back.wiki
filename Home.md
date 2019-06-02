@@ -34,4 +34,34 @@ Backoffice:
 | 9 |Módulo para el reclamo de equipaje extraviado | Jorge Viloria | 9 |
 | 9 |Módulo para el reclamo de equipaje extraviado| Herick Navarro | 9 |
 
+Frontoffice:
+
+| N° Módulo|       Módulo                                         |       Integrante        |     N° de Grupo    |
+| :-------:|:----------------------------------------------------:|:-----------------------:|:------------------:|
+| 1 |Módulo para la gestión de planificación de vacaciones (itinerario)           |  Aaron Perez    | 10 | 
+| 1 |Módulo para la gestión de planificación de vacaciones (itinerario)          |   Boris Torrado         | 10 | 
+| 1 |Módulo para la gestión de planificación de vacaciones (itinerario)           |    Samuel Acevedo       | 10 | 
+| 2 |Módulo para la gestión del diario del viaje     |  Aaron Perez            | 10 |
+| 2 |Módulo para la gestión del diario del viaje      |  Boris Torrado             | 10 |
+| 2 |Módulo para la gestión del diario del viaje      |  Samuel Acevedo           | 10 |
+| 3 |Módulo para la gestión de compra o pago de reservaciones|  Pedro Alvarez            | 11 |
+| 3 |Módulo para la gestión de compra o pago de reservaciones     |  Marco Licini             | 11 |
+| 3 |Módulo para la gestión de compra o pago de reservaciones     |  Rafael Sanchez          | 11 |
+| 4 |Módulo para la gestión de reserva de vuelos     |  Marco Ali            | 12 |
+| 4 |Módulo para la gestión de reserva de vuelos      |  Gino Lopez             | 12 |
+| 4 |Módulo para la gestión de reserva de vuelos     |  Roberto Vazquez           | 12 |
+| 5 |Módulo para la gestión de reserva de automóviles     |    Luis Marchan          | 13 |
+| 5 |Módulo para la gestión de reserva de automóviles     |    Marco Lozano           | 13 |
+| 5 |Módulo para la gestión de reserva de automóviles     |    Verónica Hevia        | 13 |
+| 6 |Módulo para la gestión de reserva de habitación de hotel     |   Luis Marchan           | 13 |
+| 6 |Módulo para la gestión de reserva de habitación de hotel     |   Marco Lozano            | 13 |
+| 6 |Módulo para la gestión de reserva de habitación de hotel     |    Verónica Hevia        | 13 |
+| 7 |Módulo para la gestión de reserva de restaurante| Nathaly Bakerian | 14 | 
+| 7 |Módulo para la gestión de reserva de restaurante | Carlos Sanoja | 14 | 
+| 7 |Módulo para la gestión de reserva de restaurante | Ederson Moncada | 14 | 
+| 8 |Módulo para la gestión de reserva de cruceros | Nathaly Bakerian | 14 | 
+| 8 |Módulo para la gestión de reserva de cruceros | Carlos Sanoja | 14 | 
+| 8 |Módulo para la gestión de reserva de cruceros | Ederson Moncada | 14 |
+
+
 
