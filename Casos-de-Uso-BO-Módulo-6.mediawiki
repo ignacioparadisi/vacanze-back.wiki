@@ -44,4 +44,48 @@
 6.2. El administrador modifica los campos incorrectos.<br/>
 6.3. El sistema se vuelve al paso 5.
 |-
+|}
 
+
+==='''VA_CU_BO_06_08: Eliminar Hotel'''===
+{|
+!Caso de Uso
+|Eliminar Hotel
+|-
+!Código
+|VA_CU_BO_06_08 
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Se debe haber iniciado sesión como administrador.
+#Se debe tener al menos un hotel registrado en el sistema para ser eliminado
+#El hotel ha ser eliminado no puede tener reservaciones.
+|-
+!Condición Final del Éxito
+|Se elimina la información del hotel en la base de datos y el administrador recibe un mensaje diciendo “Hotel eliminado”.
+|-
+!Condición Final de Fallo
+|El administrador recibe un mensaje diciendo “Error al eliminar hotel”, y el hotel no es eliminado.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El administrador selecciona la opción de “Eliminar hotel”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El administrador de hoteles selecciona la opción “Eliminar hotel”.
+#El sistema pide al usuario confirmar la acción.
+#El administrador selecciona la opción “Confirmar”.
+#El sistema presenta un mensaje de eliminación completada.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1. El usuario selecciona la opción “Cancelar” y es devuelto a la pantalla de administración de hoteles.<br/>
+3.1. Si ocurre un error eliminando, el sistema presenta un mensaje.<br/>
+|-
+|}
