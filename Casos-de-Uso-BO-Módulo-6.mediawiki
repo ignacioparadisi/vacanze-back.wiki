@@ -106,10 +106,10 @@
 #Se debe tener al menos un hotel registrado en el sistema para ser Activado.
 |-
 !Condición Final del Éxito
-|Se modifica la información del hotel en la base de datos cambiando su “estatus a activo” y el administrador recibe un mensaje diciendo “Hotel desactivado”.
+|Se modifica la información del hotel en la base de datos cambiando su estatus a “activo” y el administrador recibe un mensaje confirmando el cambio de estatus del hotel.
 |-
 !Condición Final de Fallo
-|El administrador recibe un mensaje diciendo “Error al desactivar hotel”, y el hotel no es desactivado.
+|El administrador recibe un mensaje diciendo “Error al cambiar el estatus del hotel”, y el hotel no es desactivado.
 |-
 !Actor Primario
 |Administrador.
@@ -134,3 +134,44 @@
 |}
 
 
+==='''VA_CU_BO_06_10: Desactivar Hotel'''===
+{|
+!Caso de Uso
+|Desactivar hotel
+|-
+!Código
+|VA_CU_BO_06_10
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Se debe haber iniciado sesión como administrador.
+#Se debe tener al menos un hotel registrado en el sistema para ser Desactivado.
+|-
+!Condición Final del Éxito
+|Se modifica la información del hotel en la base de datos cambiando su estatus a “Inactivo” y el administrador recibe un mensaje confirmando el cambio de estatus del hotel.
+|-
+!Condición Final de Fallo
+|El administrador recibe un mensaje diciendo “Error al cambiar el estatus del hotel”, y el hotel no es activado.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El administrador selecciona la opción de “Desactivar/Activar hotel”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El administrador de hoteles selecciona la opción “Desactivar/Activar hotel”.
+#El sistema pide al administrador confirmar la acción.
+#El administrador selecciona la opción “Confirmar”.
+#El sistema presenta un mensaje de cambio de estatus completado.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1. El administrador selecciona la opción “Cancelar” y es devuelto a la pantalla de administración de hoteles.<br/>
+3.1. Si ocurre un error eliminando, el sistema presenta un mensaje.<br/>
+|-
+|}
