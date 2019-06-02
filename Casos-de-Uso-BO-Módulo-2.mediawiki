@@ -50,7 +50,7 @@
 
 |}
 
-==='''Va_CU_BO_02_01: Crear Usuario Cliente'''===
+==='''Va_CU_BO_02_02: Crear Usuario Cliente'''===
 {| 
 !Caso de uso
 |Crear Usuario Cliente
@@ -80,13 +80,14 @@
 |colspan="2"|
 *1. El usuario entra a la sección de registro.
 *2. El sistema muestra los campos necesarios a llenar.
-*3. El usuario llena los datos del usuario a crear.
+*3. El cliente llena los datos del usuario a crear.
 *4. El usuario presiona el botón "Registrar".
 *5. El sistema muestra el mensaje de éxito con el mensaje “Usuario creado satisfactoriamente”. El caso de uso termina
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
+*1.1. El usuario pulsa "Cancelar". El caso de uso termina.
 *4.1. Si el usuario deja el campo de nombre en blanco se muestra un mensaje de error debajo del campo.
 *4.2. Si el usuario deja el campo de apellido en blanco se muestra un mensaje de error debajo del campo.
 *4.3. Si el usuario deja el campo de cédula de identidad en blanco o se ingresa un carácter no numérico se muestra un mensaje de error debajo del campo.
@@ -184,6 +185,41 @@
 |-
 |colspan="2"|
 *3.1. Si el usuario introduce caracteres y/o formatos inválidos en los campos se muestra un mensaje de error y no se guardan los cambios.
+|-
+|-
+
+|}
+
+==='''VA_CU_BO_02_05: Listar Empleados'''===
+{| 
+!Caso de uso
+|Listar Empleados
+|- 
+!Código
+|VA_CU_BO_02_05
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe estar registrado y haber iniciado sesión en el sistema..
+*2. El usuario debe tener un rol de "administrador"
+|-
+!Condición Final del Éxito
+|El administrador lista los empleados con éxito.
+|-
+!Condición Final de Fallo
+|El administrador no puede listar los empleados.
+|-
+!Actor Primario
+|Administrador del sistema.
+|-
+!Disparador
+|Se presiona el botón de “Usuarios".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. Se muestran una lista de los empleados del sistema.
 |-
 |-
 
