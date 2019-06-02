@@ -6,7 +6,7 @@ Para la aplicación Vacanze se han establecido una serie de estándares para los
 El formato para identificar los requerimientos funcionales es el siguiente: VA_RF_NM_NR
 * VA: Identificación del Proyecto (VACANZE)
 * RF: Requerimiento Funcional
-* RA : Rol de la Aplicación (BA para Backoffice y Fr para FrontOffice)
+* RA : Rol de la Aplicación (BO para Backoffice y FO para FrontOffice)
 * NM: Número de Modulo
 * NR: Número de Requerimiento
 
@@ -19,6 +19,6 @@ El formato para identificar los requerimientos no funcionales es el siguiente: V
 ## Casos de Uso:
 El formato para identificar los casos de uso es el siguiente: CU_NM_NCU
 * CU: Caso de Uso
-* RA : Rol de la Aplicación (BA para Backoffice y Fr para FrontOffice)
+* RA : Rol de la Aplicación (BO para Backoffice y FO para FrontOffice)
 * NM: Número de Modulo
 * NCU: Número de Caso de Uso
