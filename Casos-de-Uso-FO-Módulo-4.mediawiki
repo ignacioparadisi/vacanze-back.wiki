@@ -29,114 +29,73 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-*1. El sistema muestra la ventana que contiene el formulario de inicio de sesión.
-*2. El usuario coloca su nombre de usuario o correo y su contraseña de acceso al sistema, luego presiona botón "Iniciar sesión".
-*3. El sistema valida que la información suministrada por el usuario sea correcta. y lo envía a la landing page del sistema.
-*4. El Caso de Uso finaliza.
-
+*1. El usuario presiona Realizar Reserva de Vuelo.
+*2. El sistema de reservación de vuelos pide los siguientes datos:(Tipo de Vuelo, Origen, Destino y Fechas) 
+*3. El usuario presiona el botón Buscar.
+*4. El sistema valida los datos requeridos.
+*5. Muestra por pantalla los datos de la reservación del vuelo.
+*6. El usuario presiona el botón Reservar.
+*7. Se reserva el o los cupos para el vuelo escogido.
+*8. Se devuelve el mensaje de confirmación Reserva de vuelo realizada, junto con el ID y la fecha que realizó la reservación al usuario. 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*1.1. El usuario presionó botón "Atrás". El caso de uso termina.
-*2.1. El usuario introducido no existe.
-*2.1.1 Se muestra mensaje de error y se retorna al paso 2.
-*2.2. La contraseña introducida no es correcta.
-*2.2.1 Se muestra mensaje de error y se retorna al paso 2.
-
+*2.1. El usuario no suministra la información en los campos requeridos. 
+*2.1.1. Se muestra un mensaje de error.
+*2.1.2. El caso de uso continua.
+*2.2. El usuario presiona el botón Pagar Reservaciones
+*2.2.1. El caso de uso termina.
+*5.1 El usuario presiona el botón Cancelar.
+*5.1.1. El caso de uso termina.
 |-
 |-
 
 |}
 
-==='''VA_CU_BO_01_02: Cambio de Clave'''===
+==='''VA_CU_BO_12_02: Consultar Reservaciones'''===
 {| 
 !Caso de uso
-|Recuperar Contraseña
+|Consultar Reservaciones
 |- 
 !Código
-|VA_CU_BO_01_02
+|VA_CU_BO_12_02
 |- 
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-*1. Usuario registrado en el sistema
+*1. El usuario debe iniciar sesión en el sistema Vacanze.
 |-
 !Condición Final del Éxito
-|El Cliente cambia la contraseña y recupera la cuenta.
+|El usuario observa por pantalla, toda la lista de reservaciones de vuelos que ha realizado a su nombre.
 |-
 !Condición Final de Fallo
-|El cliente no pudo cambiar la contraseña.
-|-
-!Actor Primario
-|Cliente del sistema.
-|-
-!Disparador
-|Usuario presiona en el enlace 'Olvidó su contraseña'.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-*1. Usuario presiona el enlace Olvidó su contraseña.
-*2. El sistema muestra la ventana para recuperar contraseña..
-*3. El usuario introduce el correo electrónico con el cual se registró y al que se le va a enviar el correo de recuperación de contraseña y presiona la opción Aceptar.
-*4. El sistema valida que la información introducida sea la correcta.
-*5. El usuario recibe un correo con la nueva contraseña generada.
-*6. El sistema guarda la nueva contraseña
-*7. El caso de uso finaliza.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-*2.1. El usuario presiona el botón Cancelar. El caso de uso finaliza.
-*4.1. La sintaxis del correo es incorrecta. Se muestra un mensaje de error y regresa al 2.3.
-*4.1.1 El sistema muestra mensaje de error y se retorna al paso 2.
-*4.2. El correo ingresado no existe en la base de datos.
-*4.2.1. El sistema muestra un mensaje de error y regresa al paso 2.
-*4.3. El usuario deja en blanco el campo del correo electrónico
-*4.3.1 El sistema muestra un mensaje de error y se retorna al paso 2.
-|-
-|-
-
-|}
-
-
-==='''VA_CU_BO_01_03: Landing Page'''===
-{| 
-!Caso de uso
-|Landing Page
-|- 
-!Código
-|VA_CU_BO_01_03
-|- 
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-*1. El usuario debe estar registrado y haber iniciado sesión en el sistema..
-|-
-!Condición Final del Éxito
-|El usuario se puede mover entre las vistas libremente.
-|-
-!Condición Final de Fallo
-|El usuario no accede a la Landing Page
+|El usuario recibe un mensaje que indica "Error en la consulta de sus reservaciones".
 |-
 !Actor Primario
 |Usuario del sistema.
 |-
 !Disparador
-|El usuario ingresa al sistema por primera vez.
+|El usuario presiona Consultar Reservaciones.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-*1. El usuario ingresa a su cuenta.
-*2. El sistema lo redirige al Landing Page donde se le muestra las opciones disponibles que puede realizar.
-*3. Fin del caso de uso.
+*1. El usuario presiona Consultar Reservaciones.
+*2. El sistema genera por pantalla una lista de todas las reservaciones hechas a nombre del usuario
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-
+*2.1. El usuario presiona la opción cambiar reservación. 
+*2.1.1. Cambia los datos de la reservación (fechas, ruta comercial y pasajeros).
+*2.1.2. El sistema valida los nuevos datos obtenidos.
+*2.1.3. Se devuelve el mensaje de confirmación "Reserva de vuelo modificada".
+*2.1.3. El caso de uso continua.
+*2.2. El usuario presiona cancelar reservación. 
+*2.2.1. Se muestra un mensaje de confirmación preguntando si desea cancelar.
+*2.2.2. Se cancela la reserva del vuelo, mostrando un mensaje de confirmación.
+*2.2.3. El caso de uso continua.
 |-
 |-
 
