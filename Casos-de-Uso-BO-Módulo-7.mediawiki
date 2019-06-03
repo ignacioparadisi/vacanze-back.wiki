@@ -15,7 +15,7 @@
 #Se tienen los datos de un nuevo restaurante que se quiere registrar en el sistema.
 |-
 !Condición Final del Éxito
-|Se almacena la información del restaurante en la base de datos y el administrador de restaurantes recibe un mensaje diciendo “Restaurante registrado” incluyendo el código y el nombre del mismo.
+|Se almacena la información del restaurante en la base de datos y el administrador de restaurantes recibe un mensaje diciendo “Restaurante Creado” incluyendo el código y el nombre del mismo.
 |-
 !Condición Final de Fallo
 |El administrador recibe un mensaje diciendo “Error al registrar restaurante” incluyendo cada error.
@@ -34,7 +34,7 @@
 #El administrador llena los campos del formulario.
 #El administrador selecciona la opción “Guardar”.
 #El sistema valida los datos recibidos y los almacena.
-#El sistema presenta un mensaje de "Restaurante Registrado".
+#El sistema presenta un mensaje de "Restaurante Creado".
 |-
 !colspan="2"|Extensiones
 |-
