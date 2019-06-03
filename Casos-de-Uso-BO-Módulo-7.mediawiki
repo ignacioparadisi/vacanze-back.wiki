@@ -119,7 +119,7 @@
 |Administrador.
 |-
 !Disparador
-|El administrador selecciona la opción de “Mostrar”.
+|El administrador selecciona la opción de “Restaurantes”.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
