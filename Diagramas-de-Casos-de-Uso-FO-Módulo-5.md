@@ -1,0 +1,1 @@
+![Texto alternativo](https://i.imgur.com/nk43tej.png)
