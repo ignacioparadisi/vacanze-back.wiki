@@ -10,6 +10,6 @@
 
 ## Diagrama de Secuencia para _Consultar rutas por barco_ ![](https://user-images.githubusercontent.com/25205116/58836369-a19fe280-8626-11e9-8ccc-aa067cbcc80e.png)
 
-## Diagrama de Secuencia para _Agregar ruta_ 
+## Diagrama de Secuencia para _Agregar ruta_ ![](https://user-images.githubusercontent.com/25205116/58836510-fba0a800-8626-11e9-8538-ee6f09399861.png)
 
-## Diagrama de Secuencia para _Eliminar ruta_ 
+## Diagrama de Secuencia para _Eliminar ruta_ ![](https://user-images.githubusercontent.com/25205116/58836558-1a9f3a00-8627-11e9-8081-d6aae38889b7.png)
