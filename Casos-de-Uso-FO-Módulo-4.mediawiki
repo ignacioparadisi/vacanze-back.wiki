@@ -1,10 +1,11 @@
-== CU-13-01 ==
+== CU-12-01 ==
 {| class="wikitable"
-! CU-13-01
-! Reservar VUELO (ESTAMOS TRABAJANDO).
+! CU-12-01
+! Reservar Vuelo.
 |-
 | Precondición
-| El usuario presiona el botón “Reservar Automóvil.”
+| El usuario debe poseer una cuenta en el sistema Vacanze.
+| El usuario debe iniciar sesión en el sistema Vacanze.
 |-
 | Condición final de exito
 | El usuario completa la reserva del automóvil.
