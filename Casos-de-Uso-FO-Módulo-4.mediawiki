@@ -1,12 +1,12 @@
 =='''Modulo 12: Módulo para la gestión de reserva de vuelos.'''==
 
-==='''VA_CU_BO_12_01: Reservar Vuelo'''===
+==='''VA_CU_FO_12_01: Reservar Vuelo'''===
 {| 
 !Caso de uso
 |Reservar Vuelo
 |- 
 !Código
-|VA_CU_BO_12_01
+|VA_CU_FO_12_01
 |- 
 !colspan="2"|Precondiciones
 |-
@@ -53,13 +53,13 @@
 
 |}
 
-==='''VA_CU_BO_12_02: Consultar Reservaciones'''===
+==='''VA_CU_FO_12_02: Consultar Reservaciones'''===
 {| 
 !Caso de uso
 |Consultar Reservaciones
 |- 
 !Código
-|VA_CU_BO_12_02
+|VA_CU_FO_12_02
 |- 
 !colspan="2"|Precondiciones
 |-
