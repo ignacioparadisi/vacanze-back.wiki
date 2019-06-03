@@ -1,4 +1,4 @@
-## Diagrama de Secuencia para _Consultar barcos_ !
+## Diagrama de Secuencia para _Consultar barcos_ !![](https://user-images.githubusercontent.com/25205116/58833544-41f20900-861f-11e9-9065-37f1c4458b18.png)
 
 ## Diagrama de Secuencia para _Agregar barco_ !
 
