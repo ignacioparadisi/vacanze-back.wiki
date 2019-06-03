@@ -10,8 +10,14 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 ### Módulo 2 : Gestión de roles y usuarios.
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
-| VA_RF_BO_02_01 | El Sistema Deberá Permitir el Registro de Usuario. | Alta |
-| VA_RF_BO_02_02 | El Sistema Deberá Permitir Modificar los Datos del Usuario. | Alta |
+| VA_RF_BO_02_01 | El Sistema Deberá Permitir el Registro de un Usuario Cliente. | Alta |
+| VA_RF_BO_02_02 | El Sistema Deberá Permitir Revisar el Perfil de Usuario. | Alta |
+| VA_RF_BO_02_03 | El Sistema Deberá Permitir Modificar el Perfil de Usuario. | Alta |
+| VA_RF_BO_02_04 | El Sistema Deberá Permitir la Creación de Usuarios Empleados. | Alta |
+| VA_RF_BO_02_05 | El Sistema Deberá Permitir Revisar el Listado de Usuarios Empleados. | Alta |
+| VA_RF_BO_02_06 | El Sistema Deberá Permitir Modificar los Datos del Usuario Empleado. | Alta |
+| VA_RF_BO_02_07 | El Sistema Deberá Permitir Eliminar un Usuario Empleado. | Alta |
+
 
 ### Módulo 6 : Gestión de hoteles por ciudad.
 | Identificador | Requerimiento | Prioridad |
