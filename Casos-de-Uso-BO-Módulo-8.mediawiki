@@ -289,10 +289,64 @@ N/A
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1 El usuario presiona el botón de regresar.
-2.1.1 El sistema regresa al usuario a la vista con la tabla de barcos. El caso de uso finaliza.
+*2.1 El usuario presiona el botón de regresar.
+*2.1.1 El sistema regresa al usuario a la vista con la tabla de barcos. El caso de uso finaliza.
 
 |-
 |-
 
 |}
+
+==='''VA_CU_BO_08_07: Agregar Ruta'''===
+{| 
+!Caso de uso
+|Agregar Ruta
+|- 
+!Código
+|VA_CU_BO_08_07
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe estar registrado en el sistema con rol de administrador.
+*2. El usuario debe ingresar un correo y una contraseña válidos.
+*3. El usuario debe seleccionar la opción para gestionar cruceros.
+|-
+!Condición Final del Éxito
+|El usuario logra agregar una ruta al sistema.
+|-
+!Condición Final de Fallo
+|El usuario no logra agregar una ruta al sistema.
+|-
+!Actor Primario
+|Administrador del sistema.
+|-
+!Disparador
+|Usuario presiona el botón de "Agregar Ruta".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. Usuario presiona el botón de "Agregar Ruta".
+*2. El sistema muestra la ventana con el formulario para agregar rutas.
+*3. El usuario llena los datos requeridos en el formulario.
+*4. El sistema valida que la información introducida sea coherente.
+*5. El usuario presiona el botón de agregar.
+*6. El sistema guarda la nueva ruta barco.
+*7. El caso de uso finaliza.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*3.1. El usuario no introduce información coherente. El sistema notifica los errores al usuario. 
+*3.1.1 El usuario corrige los datos.
+*3.1.2 El sistema habilita el botón de agregar.
+*3.1.3 El usuario presiona el botón de agregar y se agrega la ruta. El caso de uso finaliza.
+*5.1 El usuario presiona el botón regresar.
+*5.1.1 El sistema devuelve al usuario a la vista con la tabla de barcos. El caso de uso finaliza.
+
+|-
+|-
+
+|}
+
