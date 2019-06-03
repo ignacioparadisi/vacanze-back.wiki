@@ -248,7 +248,7 @@
 #El administrador de restaurantes selecciona el checkbox para cambiar al estado deseado el restaurante.
 #El sistema pide al administrador confirmar la acción.
 #El administrador selecciona la opción “Confirmar”.
-#El sistema presenta un mensaje de cambio de estatus completado.
+#El sistema presenta un mensaje diciendo "Restaurante Actualizado".
 |-
 !colspan="2"|Extensiones
 |-
