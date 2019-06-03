@@ -18,7 +18,7 @@
 |Se almacena la información del restaurante en la base de datos y el administrador de restaurantes recibe un mensaje diciendo “Restaurante Creado” incluyendo el código y el nombre del mismo.
 |-
 !Condición Final de Fallo
-|El administrador recibe un mensaje diciendo “Error al registrar restaurante” incluyendo cada error.
+|El administrador recibe un mensaje diciendo “Error al Registrar Restaurante” incluyendo cada error.
 |-
 !Actor Primario
 |Administrador.
