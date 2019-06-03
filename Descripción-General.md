@@ -26,4 +26,4 @@ Este modulo se encarga de la reserva de habitaciones de hotel por ciudad.
 # Características del Usuario
 Los usuarios del sistema serán todas aquellas personas que busquen una manera cómoda e integral de planificar sus vacaciones, reservas y transporte.
 # Restricciones
-El sistema ***Vacanze*** podrá utilizarse desde cualquier navegador web.
+El sistema ***Vacanze*** podrá utilizarse desde navegadores web tales como Google Chrome, Mozilla Firefox o Microsoft Edge.  
