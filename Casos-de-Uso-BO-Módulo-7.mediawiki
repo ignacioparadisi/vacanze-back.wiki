@@ -205,7 +205,7 @@
 #El administrador de restaurantes selecciona el símbolo “🗑️”.
 #El sistema pide al administrador confirmar la acción.
 #El administrador selecciona la opción “Confirmar”.
-#El sistema presenta un mensaje de "Restaurante Eliminado".
+#El sistema presenta un mensaje de "Restaurante Eliminado" y se elimina el registro del restaurante seleccionado.
 |-
 !colspan="2"|Extensiones
 |-
