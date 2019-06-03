@@ -8,7 +8,7 @@
 
 ## Diagrama de Secuencia para _Eliminar barco_ ![](https://user-images.githubusercontent.com/25205116/58835894-330e5500-8625-11e9-849d-b22c94c70f9b.png)
 
-## Diagrama de Secuencia para _Consultar rutas por barco_ 
+## Diagrama de Secuencia para _Consultar rutas por barco_ ![](https://user-images.githubusercontent.com/25205116/58836369-a19fe280-8626-11e9-8ccc-aa067cbcc80e.png)
 
 ## Diagrama de Secuencia para _Agregar ruta_ 
 
