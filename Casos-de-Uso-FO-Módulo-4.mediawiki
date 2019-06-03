@@ -1,4 +1,4 @@
-=='''Modulo 12: Módulo de ingreso, seguridad, cambiar clave y landing page, .'''==
+=='''Modulo 12: Módulo para la gestión de reserva de vuelos.'''==
 
 ==='''VA_CU_BO_12_01: Reservar Vuelo'''===
 {| 
@@ -15,16 +15,16 @@
 *2. El usuario debe iniciar sesión en el sistema Vacanze.
 |-
 !Condición Final del Éxito
-|El usuario recibe un mensaje que indica Reserva de vuelo realizada con el ID de la reserva y la fecha que realizó la reserva.
+|El usuario pudo realizar la reserva del vuelo.
 |-
 !Condición Final de Fallo
-|El usuario recibe un mensaje que indica No se pudo realizar la reserva del vuelo con el ID y el mensaje del error. 
+|El usuario no pudo realizar la reserva del vuelo.
 |-
 !Actor Primario
 |Usuario del sistema.
 |-
 !Disparador
-|Iniciar o acceder a la página Vacanze.
+|El usuario presiona Realizar Reserva de Vuelo.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -49,56 +49,6 @@
 
 |}
 
-==='''VA_CU_BO_01_02: Cambio de Clave'''===
-{| 
-!Caso de uso
-|Recuperar Contraseña
-|- 
-!Código
-|VA_CU_BO_01_02
-|- 
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-*1. Usuario registrado en el sistema
-|-
-!Condición Final del Éxito
-|El Cliente cambia la contraseña y recupera la cuenta.
-|-
-!Condición Final de Fallo
-|El cliente no pudo cambiar la contraseña.
-|-
-!Actor Primario
-|Cliente del sistema.
-|-
-!Disparador
-|Usuario presiona en el enlace 'Olvidó su contraseña'.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-*1. Usuario presiona el enlace Olvidó su contraseña.
-*2. El sistema muestra la ventana para recuperar contraseña..
-*3. El usuario introduce el correo electrónico con el cual se registró y al que se le va a enviar el correo de recuperación de contraseña y presiona la opción Aceptar.
-*4. El sistema valida que la información introducida sea la correcta.
-*5. El usuario recibe un correo con la nueva contraseña generada.
-*6. El sistema guarda la nueva contraseña
-*7. El caso de uso finaliza.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-*2.1. El usuario presiona el botón Cancelar. El caso de uso finaliza.
-*4.1. La sintaxis del correo es incorrecta. Se muestra un mensaje de error y regresa al 2.3.
-*4.1.1 El sistema muestra mensaje de error y se retorna al paso 2.
-*4.2. El correo ingresado no existe en la base de datos.
-*4.2.1. El sistema muestra un mensaje de error y regresa al paso 2.
-*4.3. El usuario deja en blanco el campo del correo electrónico
-*4.3.1 El sistema muestra un mensaje de error y se retorna al paso 2.
-|-
-|-
-
-|}
 
 ==='''VA_CU_BO_01_03: Landing Page'''===
 {| 
