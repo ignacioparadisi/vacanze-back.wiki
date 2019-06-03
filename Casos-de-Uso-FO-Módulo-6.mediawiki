@@ -1,6 +1,6 @@
-==CU-13-02==
+==VA_CU_FO_05_02==
 {| class="wikitable"
-! CU-13-02
+! VA_CU_FO_05_02
 ! Reservar Habitación.
 |-
 | Precondición
