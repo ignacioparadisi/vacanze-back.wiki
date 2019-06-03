@@ -1,0 +1,44 @@
+==CU-13-02==
+{| class="wikitable"
+! CU-13-02
+! Reservar Habitación.
+|-
+| Precondición
+| El usuario presiona el botón “Reservar habitación.”
+|-
+| Condición final de exito
+| El usuario completa la reserva de la habitación.
+|-
+| Condición final de fallo
+| El usuario no encuentra habitaciones disponibles para la fecha seleccionada con la ubicación.
+|-
+| Actor principal
+| Usuario
+|-
+| Disparador
+| Se presiona el botón “Buscar”.
+|-
+| Escenario principal de éxito
+| 1 : El usuario selecciona la opción de reserva en el menú principal de habitaciones.<br />
+
+2 : El usuario selecciona país y ciudad.<br />
+
+3 : El usuario selecciona la fecha de entrada y salida.<br />
+
+4 : El usuario consulta habitaciones disponibles.<br />
+
+5 : El usuario ingresa sus datos en el formulario.<br />
+
+6 : El usuario completa la reserva.
+|-
+| Extensiones
+| 2.1: El usuario no selecciona país y ciudad, termina el caso de uso.<br />
+
+3.1: El usuario no selecciona fecha de entrada y salida, termina el caso de uso.<br />
+
+4.1: El usuario no consigue habitaciones disponibles, termina el caso de uso.<br />
+
+5.1: El usuario no ingresa sus datos del formulario, termina el caso de uso.<br />
+
+6.1: El usuario no completa la reserva, termina el caso de uso.
+|}
