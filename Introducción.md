@@ -17,5 +17,5 @@ El presente documento consta de cuatro partes:
 * **Introducción**: Consta de las definiciones principales del sistema, ademas del propósito del mismo. 
 * **Descripción General**: muestra una visión mas detallada de las funcionalidades del sistema, así como sus características y restricciones.    
 * **Requerimientos**: Se identifica el estándar del sistema ademas de los requerimientos funcionales y no funcionales del mismo.
-* **Anexos**:
+* **Anexos**: Se muestran los casos de uso con sus respectivos diagramas que facilitan el entendimiento de las funciones del sistema.
 
