@@ -4,7 +4,7 @@
 
 ## Diagrama de Secuencia para _Inhabilitar barco_ ![](https://user-images.githubusercontent.com/25205116/58835248-75369700-8623-11e9-803d-7687ed2be621.png)
 
-## Diagrama de Secuencia para _Modificar barco_ 
+## Diagrama de Secuencia para _Modificar barco_ ![](https://user-images.githubusercontent.com/25205116/58835762-d14deb00-8624-11e9-84e5-9012e9c288bc.png)
 
 ## Diagrama de Secuencia para _Eliminar barco_ 
 
