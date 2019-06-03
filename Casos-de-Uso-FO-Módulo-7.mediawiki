@@ -1,0 +1,47 @@
+=='''Modulo 14: Módulo para la gestión de reserva de restaurantes.'''==
+==='''VA_CU_FO_14_01: Reservar Restaurante'''===
+{|
+!Caso de uso	
+|Reservar Restaurante
+|-
+!Código
+|VA_CU_FO_14_01
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1.	El usuario debe estar registrado y haber iniciado sesión en el sistema.
+|-
+!Condición Final de Éxito
+|El usuario recibe un mensaje que indica Reserva de restaurante realizada.
+|-
+!Condición Final de Fallo
+|El usuario recibe un mensaje que indica No se pudo realizar la reserva del restaurante.
+|- 
+!Actor Primario	
+|Usuario
+|-
+!Disparador
+|El usuario presionar Realizar Reserva de Restaurante
+|-
+!colspan="2"|Escenario principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario presiona el botón Reservar Restaurante
+*2. El usuario debe proveer los siguientes datos:Fecha de reserva, Hora de reserva, Cantidad de personas,Ciudad donde está ubicado el restaurante.
+*3.El usuario presiona le botón buscar
+*4.El sistema mostrara a continuación una lista de restaurantes disponibles según la información que provisionó
+*5. El usuario selecciona el restaurante de su preferencia
+*6. El sistema valida los datos suministrados por el usuario y realiza la reserva en el restaurante seleccionado
+*7. Se regresa un mensaje de reserva de restaurante satisfactoria
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*2.1. El usuario no suministra los datos solicitados por el sistema
+*2.1.1. El usuario recibe un mensaje de error sobre la falta de campos por llenar
+*4.1. El usuario ingresa una fecha y hora que no coincide con ninguna búsqueda
+*4.1.1. El sistema mostrará un cuadro vacío con el mensaje de que no hay restaurantes disponibles con la información solicitada
+|-
+|-
+|}
