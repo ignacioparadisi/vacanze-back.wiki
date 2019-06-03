@@ -45,6 +45,9 @@ N/A
 
 |}
 
+
+
+
 ==='''VA_CU_BO_08_02: Agregar barco'''===
 {| 
 !Caso de uso
