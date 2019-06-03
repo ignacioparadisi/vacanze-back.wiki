@@ -19,7 +19,7 @@
 |El usuario  puede ver la información de los barcos.
 |-
 !Condición Final de Fallo
-|El usuario no pudo ver la información de los barcos.
+|El usuario no pudede ver la información de los barcos.
 |-
 !Actor Primario
 |Administrador del sistema.
@@ -251,3 +251,48 @@ N/A
 
 |}
 
+==='''VA_CU_BO_08_06: Consultar rutas por barco'''===
+{| 
+!Caso de uso
+|Consultar rutas por barco
+|- 
+!Código
+|VA_CU_BO_08_06
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe estar registrado en el sistema con rol de administrador.
+*2. El usuario debe ingresar un correo y una contraseña válidos.
+*3. El usuario debe seleccionar la opción para gestionar cruceros.
+|-
+!Condición Final del Éxito
+|El usuario  puede ver la información de las rutas del barco correspondiente.
+|-
+!Condición Final de Fallo
+|El usuario no puede ver la información de las rutas del barco correspondiente.
+|-
+!Actor Primario
+|Administrador del sistema.
+|-
+!Disparador
+|Usuario presiona el botón de "Ver rutas" del barco que desea consultar.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario presiona el botón de ver rutas del barco que desea consultar.
+*2. El sistema le muestra al usuario la tabla con las rutas del barco seleccionado.
+*3. El Caso de Uso finaliza.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.1 El usuario presiona el botón de regresar.
+2.1.1 El sistema regresa al usuario a la vista con la tabla de barcos. El caso de uso finaliza.
+
+|-
+|-
+
+|}
