@@ -38,15 +38,17 @@
 8:  Se devuelve el mensaje de confirmación "Reserva de vuelo realizada", junto con el ID y la fecha que realizó la reservación al usuario. 
 |-
 | Extensiones
-| 2.1: El usuario no selecciona país y ciudad, termina el caso de uso.<br />
+| 2.1: El usuario no suministra la información en los campos requeridos.<br />
 
-3.1: El usuario no selecciona fecha de alquiler y retorno, termina el caso de uso.<br />
+   2.1.1: Se muestra un mensaje de error.<br />
 
-4.1: El usuario no consigue automóviles disponibles, termina el caso de uso.<br />
+   2.1.2: El caso de uso continua.<br />
 
-5.1: El usuario no selecciona un automóvil, termina el caso de uso.<br />
+2.2: El usuario presiona el botón Pagar Reservaciones.<br /> 
 
-6.1: El usuario no ingresa sus datos del formulario, termina el caso de uso.<br />
+   2.2.1: El caso de uso termina.<br />
 
-7.1: El usuario no completa la reserva, termina el caso de uso.<br />
+5.1: El usuario presiona el botón Cancelar<br />
+
+   5.1.1: El caso de uso termina.<br />
 |}
