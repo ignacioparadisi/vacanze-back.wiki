@@ -47,6 +47,133 @@
 |}
 
 
+==='''VA_CU_BO_06_02: Modificar Hotel'''===
+{|
+!Caso de Uso
+|Modificar Hotel
+|-
+!Código
+|VA_CU_BO_06_02 
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Se debe haber iniciado sesión como administrador.
+#El hotel cuya información se quiere modificar debe estar registrado en el sistema.
+#El usuario debe haber buscado previamente el hotel en el sistema y estar ubicado en la pantalla del hotel.
+|-
+!Condición Final del Éxito
+|Se almacenan los cambios en la base de datos y el administrador de hoteles recibe un mensaje diciendo “Hotel actualizado exitosamente”.
+|-
+!Condición Final de Fallo
+|El administrador recibe un mensaje diciendo “Error al actualizar hotel” incluyendo la causa de cada error.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El administrador selecciona la opción de “Actualizar hotel”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El administrador de hoteles selecciona la opción “actualizar hotel”.
+#El sistema presenta el formulario de edición con la información almacenada del hotel con la posibilidad de modificar cada campo y dos opciones “guardar” y “cancelar” en forma de botón.
+#El administrador presiona el botón “guardar”.
+#El sistema valida los datos obtenidos y los almacena.
+#El sistema presenta el mensaje “Hotel actualizado exitosamente”.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1) El administrador puede seleccionar la opción “cancelar” y devolverse a la pantalla de administración de hoteles.
+5.1) El sistema puede encontrar errores al almacenar, en dado caso se presenta un mensaje por cada error y su causa.
+5.2)  El administrador modifica los campos incorrectos.
+5.3)  El administrador presiona el botón “guardar”.
+5.3)  El sistema se devuelve al paso 4.
+|-
+|}
+
+
+==='''VA_CU_BO_06_06: Consultar hoteles'''===
+{|
+!Caso de Uso
+|Consultar hoteles
+|-
+!Código
+|VA_CU_BO_06_06 
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Se debe haber iniciado sesión como administrador de hoteles. 
+#El hotel que se desea buscar debe estar registrado en el sistema.
+|-
+!Condición Final del Éxito
+|Se muestra una pantalla con todos los hoteles registrados en el sistema.
+|-
+!Condición Final de Fallo
+|No se encuentra ningún hotel en el sistema.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El administrador selecciona la opción de “Mostrar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El administrador de hoteles selecciona la opción “Mostrar”.
+#El sistema empieza a mostrar los hoteles registrados en el sistema.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
+
+==='''VA_CU_BO_06_07: Consultar hoteler por país y ciudad'''===
+{|
+!Caso de Uso
+|Consultar hoteler por país y ciudad
+|-
+!Código
+|VA_CU_BO_06_07 
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Se debe haber iniciado sesión como administrador de hoteles. 
+#El hotel que se desea buscar debe estar registrado en el sistema.
+|-
+!Condición Final del Éxito
+|Se muestra una pantalla con todos los hoteles buscados en el sistema.
+|-
+!Condición Final de Fallo
+|No se encuentra ningún hotel en el sistema.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El administrador selecciona la opción de “Buscar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El administrador de hoteles selecciona la opción “Buscar”.
+#El administrador de hoteles debe ingresar el nombre del país y ciudad donde se encuentra los hoteles.
+#El sistema empieza a mostrar el o los hoteles que concuerda con el país y ciudad ingresado.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
+
 ==='''VA_CU_BO_06_08: Eliminar Hotel'''===
 {|
 !Caso de Uso
