@@ -1,1 +1,1 @@
-![CU-13-02](https://i.imgur.com/ny4m5lN.png)
+![CU-13-02](https://i.imgur.com/0RKilVE.png)
