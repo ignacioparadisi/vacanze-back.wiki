@@ -4,8 +4,8 @@
 ! Reservar Vuelo.
 |-
 | Precondición
-| El usuario debe poseer una cuenta en el sistema Vacanze.
-| El usuario debe iniciar sesión en el sistema Vacanze.
+| 1: El usuario debe poseer una cuenta en el sistema Vacanze.<br />
+  2: El usuario debe iniciar sesión en el sistema Vacanze.
 |-
 | Condición final de exito
 | El usuario completa la reserva del automóvil.
