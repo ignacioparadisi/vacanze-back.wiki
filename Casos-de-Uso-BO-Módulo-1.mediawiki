@@ -1,0 +1,143 @@
+=='''Modulo 1: Módulo de ingreso, seguridad, cambiar clave y landing page, .'''==
+
+==='''VA_CU_BO_01_01: Iniciar Sesión'''===
+{| 
+!Caso de uso
+|Ingresar al Sistema
+|- 
+!Código
+|VA_CU_BO_01_01
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe estar registrado en el sistema.
+*2. El usuario debe ingresar un correo y una contraseña válidos.
+|-
+!Condición Final del Éxito
+|El usuario  ingresó al sistema.
+|-
+!Condición Final de Fallo
+|El usuario no pudo ingresar al sistema.
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|Iniciar o acceder a la página Vacanze.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El sistema muestra la ventana que contiene el formulario de inicio de sesión.
+*2. El usuario coloca su nombre de usuario o correo y su contraseña de acceso al sistema, luego presiona botón "Iniciar sesión".
+*3. El sistema valida que la información suministrada por el usuario sea correcta. y lo envía a la landing page del sistema.
+*4. El Caso de Uso finaliza.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*1.1. El usuario presionó botón "Atrás". El caso de uso termina.
+*2.1. El usuario introducido no existe.
+*2.1.1 Se muestra mensaje de error y se retorna al paso 2.
+*2.2. La contraseña introducida no es correcta.
+*2.2.1 Se muestra mensaje de error y se retorna al paso 2.
+
+|-
+|-
+
+|}
+
+==='''VA_CU_BO_01_02: Cambio de Clave'''===
+{| 
+!Caso de uso
+|Recuperar Contraseña
+|- 
+!Código
+|VA_CU_BO_01_02
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. Usuario registrado en el sistema
+|-
+!Condición Final del Éxito
+|El Cliente cambia la contraseña y recupera la cuenta.
+|-
+!Condición Final de Fallo
+|El cliente no pudo cambiar la contraseña.
+|-
+!Actor Primario
+|Cliente del sistema.
+|-
+!Disparador
+|Usuario presiona en el enlace 'Olvidó su contraseña'.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. Usuario presiona el enlace Olvidó su contraseña.
+*2. El sistema muestra la ventana para recuperar contraseña..
+*3. El usuario introduce el correo electrónico con el cual se registró y al que se le va a enviar el correo de recuperación de contraseña y presiona la opción Aceptar.
+*4. El sistema valida que la información introducida sea la correcta.
+*5. El usuario recibe un correo con la nueva contraseña generada.
+*6. El sistema guarda la nueva contraseña
+*7. El caso de uso finaliza.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*2.1. El usuario presiona el botón Cancelar. El caso de uso finaliza.
+*4.1. La sintaxis del correo es incorrecta. Se muestra un mensaje de error y regresa al 2.3.
+*4.1.1 El sistema muestra mensaje de error y se retorna al paso 2.
+*4.2. El correo ingresado no existe en la base de datos.
+*4.2.1. El sistema muestra un mensaje de error y regresa al paso 2.
+*4.3. El usuario deja en blanco el campo del correo electrónico
+*4.3.1 El sistema muestra un mensaje de error y se retorna al paso 2.
+|-
+|-
+
+|}
+
+==='''VA_CU_BO_01_03: Landing Page'''===
+{| 
+!Caso de uso
+|???????????????????????
+|- 
+!Código
+|VA_CU_BO_01_03
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe estar registrado y haber iniciado sesión en el sistema..
+|-
+!Condición Final del Éxito
+|El usuario se puede mover entre las vistas libremente.
+|-
+!Condición Final de Fallo
+|El usuario no accede a la Landing Page
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|El usuario ingresa al sistema por primera vez.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario ingresa a su cuenta.
+*2. El sistema lo redirige al Landing Page donde se le muestra las opciones disponibles que puede realizar.
+*3. Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|-
+
+
+|}
