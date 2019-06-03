@@ -79,6 +79,7 @@
 |colspan="2"|
 #El administrador de restaurantes selecciona selecciona el símbolo "✏️".
 #El sistema presenta el formulario de modificación con la información almacenada del restaurante con la posibilidad de modificar cada campo y dos opciones “Guardar” y “Cancelar” en forma de botón.
+#El administrador rellena los campos que desea modificar.
 #El administrador presiona el botón “Guardar”.
 #El sistema valida los datos obtenidos y los almacena.
 #El sistema presenta el mensaje “Restaurante actualizado”.
