@@ -1,5 +1,12 @@
 A continuación se presentan los requerimientos funcionales divididos por módulos
 
+## Módulo 1 BackOffice
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| VA_RF_BO_01_01 | El Sistema Deberá Permitir el Inicio de Sesión tanto del Usuario Cliente como el Usuario Administrador y otros roles. | Alta |
+| VA_RF_BO_01_02 | El Sistema Deberá Permitir Recuperar la Contraseña del Usuario a través de una Nueva contraseña generada luego de haberla solicitado y será enviada a su correo. | Alta |
+| VA_RF_BO_01_03 | El Usuario podrá tener acceso a las funcionalidades, según sea su rol, por medio de los enlaces establecidos en la Landing Page.| Media |
+
 ## Módulo 2 BackOffice
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
