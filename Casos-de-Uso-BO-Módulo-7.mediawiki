@@ -105,7 +105,7 @@
 |-
 |colspan="2"|
 #Se debe haber iniciado sesión como administrador de restaurantes. 
-#El restaurante que se desea buscar debe estar registrado en el sistema.
+#Deben haber restaurantes registrados en el sistema.
 |-
 !Condición Final del Éxito
 |Se muestra una pantalla con todos los restaurantes registrados en el sistema.
@@ -122,8 +122,8 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El administrador de restaurantes selecciona la opción “Mostrar”.
-#El sistema empieza a mostrar los restaurantes registrados en el sistema.
+#El administrador de restaurantes selecciona la opción “Restaurantes”.
+#El sistema comienza a mostrar los restaurantes registrados en el sistema.
 |-
 !colspan="2"|Extensiones
 |-
@@ -144,7 +144,7 @@
 |-
 |colspan="2"|
 #Se debe haber iniciado sesión como administrador de restaurantes. 
-#El restaurante que se desea buscar debe estar registrado en el sistema.
+#Deben haber restaurantes registrados en el sistema.
 |-
 !Condición Final del Éxito
 |Se muestra una pantalla con todos los restaurantes buscados en el sistema.
@@ -163,7 +163,7 @@
 |colspan="2"|
 #El administrador de restaurantes selecciona la opción “Buscar”.
 #El administrador de restaurantes debe ingresar el nombre del país y de la ciudad.
-#El sistema empieza a mostrar los restaurantes que coincidan con el país y la ciudad ingresada.
+#El sistema comienza a mostrar los restaurantes que coincidan con el país y la ciudad ingresada.
 |-
 !colspan="2"|Extensiones
 |-
@@ -188,10 +188,10 @@
 #El restaurante a ser eliminado no puede tener reservaciones.
 |-
 !Condición Final del Éxito
-|Se elimina la información del restaurante en la base de datos y el administrador recibe un mensaje diciendo “Restaurante eliminado”.
+|Se elimina la información del restaurante en la base de datos y el administrador recibe un mensaje diciendo “Restaurante Eliminado”.
 |-
 !Condición Final de Fallo
-|El administrador recibe un mensaje diciendo “Error al eliminar restaurante”, y el restaurante no es eliminado.
+|El administrador recibe un mensaje diciendo “Error al Eliminar Restaurante”, y el restaurante no es eliminado.
 |-
 !Actor Primario
 |Administrador.
@@ -205,13 +205,13 @@
 #El administrador de restaurantes selecciona el símbolo “🗑️”.
 #El sistema pide al administrador confirmar la acción.
 #El administrador selecciona la opción “Confirmar”.
-#El sistema presenta un mensaje de "Restaurante eliminado".
+#El sistema presenta un mensaje de "Restaurante Eliminado".
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 2.1. El administrador selecciona la opción “Cancelar”.Se termina el caso de uso.<br/>
-3.1. Si ocurre un error eliminando, el sistema presenta un mensaje "Error al eliminar restaurante".<br/>
+3.1. Si ocurre un error eliminando, el sistema presenta un mensaje "Error al Eliminar Restaurante".<br/>
 |-
 |}
 
@@ -277,7 +277,7 @@
 |Se modifica la información del restaurante en la base de datos cambiando su estatus a “Inactivo”.
 |-
 !Condición Final de Fallo
-|El administrador recibe un mensaje diciendo “Error al cambiar el estatus del restaurante”, y el restaurante no es desactivado.
+|El administrador recibe un mensaje diciendo “Error al Cambiar el Estatus del Restaurante”, y el restaurante no es desactivado.
 |-
 !Actor Primario
 |Administrador.
