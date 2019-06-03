@@ -1,11 +1,11 @@
 ## Índice
 ## Documento ERS
 * [Introducción](https://github.com/ignacioparadisi/vacanze-back/wiki/Introducción)
-   + [Propósito](https://github.com/ignacioparadisi/vacanze-back/wiki/Prop%C3%B3sito)
-   + [Ámbito del Sistema](https://github.com/ignacioparadisi/vacanze-back/wiki/Prop%C3%B3sito)
-   + [Definiciones, Acrónimos y Abreviaciones](https://github.com/ignacioparadisi/vacanze-back/wiki/Prop%C3%B3sito)
-   + [Referencias](https://github.com/ignacioparadisi/vacanze-back/wiki/Prop%C3%B3sito)
-   + [Resumen](https://github.com/ignacioparadisi/vacanze-back/wiki/Prop%C3%B3sito)
+   + [Propósito](https://github.com/ignacioparadisi/vacanze-back/wiki/Introducción)
+   + [Ámbito del Sistema](https://github.com/ignacioparadisi/vacanze-back/wiki/Introducción)
+   + [Definiciones, Acrónimos y Abreviaciones](https://github.com/ignacioparadisi/vacanze-back/wiki/Introducción)
+   + [Referencias](https://github.com/ignacioparadisi/vacanze-back/wiki/Introducción)
+   + [Visión general del documento](https://github.com/ignacioparadisi/vacanze-back/wiki/Introducción)
 * [Descripción General](https://github.com/ignacioparadisi/vacanze-back/wiki/Descripci%C3%B3n-General)
    + [Perspectiva del Producto](https://github.com/ignacioparadisi/vacanze-back/wiki/Descripci%C3%B3n-General)
    + [Funciones del Producto](https://github.com/ignacioparadisi/vacanze-back/wiki/Descripci%C3%B3n-General)
