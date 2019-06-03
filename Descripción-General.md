@@ -1,6 +1,7 @@
 # Perspectiva del producto
 ***Vacanze*** es un sistema desarrollado para entornos web que brindará a los usuarios experiencia de avanzada a la hora de planificar sus vacaciones, brindando distintos módulos y funcionalidades para levar a cabo el propósito del mismo. 
 # Funciones del producto
+Las funciones del sistema ***Vacanze*** se separan en dos tipos, las **BackOffice** que se encargan de la gestión sin interacción directa con el cliente, y las **FrontOffice** que tienen interacción directa con el cliente.  
 ### BackOffice
 * **Ingreso al sistema, seguridad, cambio de clave y landing page.**
 * **Gestión de roles y usuarios.**
@@ -16,7 +17,13 @@
 * **Gestión del diario del viaje.**
 * **Gestión de compra o pago de reservaciones.**
 * **Gestión de reserva de vuelos.**
-* **Gestión de reserva de automóviles.**
-* **Gestión de reserva de habitación de hotel.**
+* **Gestión de reserva de automóviles.**  
+Este modulo se encarga de la reserva de automóviles por ciudad.
+* **Gestión de reserva de habitación de hotel.**  
+Este modulo se encarga de la reserva de habitaciones de hotel por ciudad.
 * **Gestión de reserva de restaurante.**
 * **Gestión de reserva de cruceros.**
+# Características del Usuario
+Los usuarios del sistema serán todas aquellas personas que busquen una manera cómoda e integral de planificar sus vacaciones, reservas y transporte.
+# Restricciones
+El sistema ***Vacanze*** podrá utilizarse desde cualquier navegador web.
