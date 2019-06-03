@@ -99,3 +99,45 @@
 |-
 
 |}
+
+==='''VA_CU_BO_01_03: Landing Page'''===
+{| 
+!Caso de uso
+|Landing Page
+|- 
+!Código
+|VA_CU_BO_01_03
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe estar registrado y haber iniciado sesión en el sistema..
+|-
+!Condición Final del Éxito
+|El usuario se puede mover entre las vistas libremente.
+|-
+!Condición Final de Fallo
+|El usuario no accede a la Landing Page
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|El usuario ingresa al sistema por primera vez.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario ingresa a su cuenta.
+*2. El sistema lo redirige al Landing Page donde se le muestra las opciones disponibles que puede realizar.
+*3. Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|-
+
+
+|}
