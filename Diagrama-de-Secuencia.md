@@ -8,6 +8,7 @@
 * [Módulo 6 BackOffice](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-de-Secuencia-BO-M%C3%B3dulo-6)
 * [Módulo 7 BackOffice](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-de-Secuencia-BO-M%C3%B3dulo-7)
 * [Módulo 8 BackOffice](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-de-Secuencia-BO-M%C3%B3dulo-8)
+* [Módulo 9 BackOffice](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-de-Secuencia-BO-M%C3%B3dulo-9)
 * [Módulo 1 FrontOffice](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-de-Secuencia-FO-M%C3%B3dulo-1)
 * [Módulo 2 FrontOffice](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-de-Secuencia-FO-M%C3%B3dulo-2)
 * [Módulo 3 FrontOffice](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-de-Secuencia-FO-M%C3%B3dulo-3)
