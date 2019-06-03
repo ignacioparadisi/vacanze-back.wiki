@@ -1,6 +1,6 @@
 ## Diagrama de Secuencia para _Consultar barcos_ ![](https://user-images.githubusercontent.com/25205116/58833544-41f20900-861f-11e9-9065-37f1c4458b18.png)
 
-## Diagrama de Secuencia para _Agregar barco_ 
+## Diagrama de Secuencia para _Agregar barco_ ![](https://user-images.githubusercontent.com/25205116/58834162-a82b5b80-8620-11e9-865a-5a7aff220d2e.png)
 
 ## Diagrama de Secuencia para _Inhabilitar barco_ 
 
