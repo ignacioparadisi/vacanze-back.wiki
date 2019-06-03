@@ -245,7 +245,7 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El administrador de restaurantes selecciona el checkbox correspondiente al estado al que se quiere cambiar el restaurante.
+#El administrador de restaurantes selecciona el checkbox para cambiar al estado deseado el restaurante.
 #El sistema pide al administrador confirmar la acción.
 #El administrador selecciona la opción “Confirmar”.
 #El sistema presenta un mensaje de cambio de estatus completado.
