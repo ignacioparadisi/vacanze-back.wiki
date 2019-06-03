@@ -1,19 +1,19 @@
 A continuación se presentan los requerimientos funcionales divididos por módulos
-
-## Módulo 1 BackOffice
+## BackOffice
+### Módulo 1 : Ingreso al sistema, seguridad, cambio de clave y landing page.
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
 | VA_RF_BO_01_01 | El Sistema Deberá Permitir el Inicio de Sesión tanto del Usuario Cliente como el Usuario Administrador y otros roles. | Alta |
 | VA_RF_BO_01_02 | El Sistema Deberá Permitir Recuperar la Contraseña del Usuario a través de una Nueva contraseña generada luego de haberla solicitado y será enviada a su correo. | Alta |
 | VA_RF_BO_01_03 | El Usuario podrá tener acceso a las funcionalidades, según sea su rol, por medio de los enlaces establecidos en la Landing Page.| Media |
 
-## Módulo 2 BackOffice
+### Módulo 2 : Gestión de roles y usuarios.
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
 | VA_RF_BO_02_01 | El Sistema Deberá Permitir el Registro de Usuario. | Alta |
 | VA_RF_BO_02_02 | El Sistema Deberá Permitir Modificar los Datos del Usuario. | Alta |
 
-## Módulo 6 BackOffice
+### Módulo 6 : Gestión de hoteles por ciudad.
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
 | VA_RF_BO_06_01 | El Sistema Deberá Permitir el Ver los Hoteles | Alta |
@@ -22,7 +22,7 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | VA_RF_BO_06_04 | El Sistema Deberá Permitir Eliminar un Hotel | Media |
 
 
-## Módulo 8 BackOffice
+### Módulo 8 : Gestión de cruceros por ciudad.
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
 | VA_RF_BO_08_01 | El Sistema Deberá Permitir el Ver los Barcos| Alta |
@@ -35,7 +35,7 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | VA_RF_BO_08_08 | El Sistema Deberá Permitir Inhabilitar un Barco | Media |
 
 
-## Módulo 9 BackOffice
+### Módulo 9 : Gestión de perdida de equipaje.
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
 | VA_RF_BO_09_01 | El Sistema Deberá Permitir Atender algún reclamo de equipaje perdido.| Alta |
@@ -49,3 +49,16 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | VA_RF_BO_09_09 | El Sistema Deberá Permitir Consultar lista de equipajes con un documento de identidad | Alta |
 | VA_RF_BO_09_10 | El Sistema Deberá Permitir Registrar casos de equipajes perdidos solo a los usuarios con el rol "Cliente" | Alta|
 | VA_RF_BO_09_11 | El Sistema Deberá Permitir Consultar reclamos hechos por el usuario autenticado | Alta|
+
+## FrontOffice
+
+### Módulo 5 : gestión de reserva de automóviles.
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| VA_RF_FO_05_01 | El Sistema Deberá Permitir buscar automóviles por país, ciudad y fecha | Alta |
+| VA_RF_FO_05_02 | El Sistema Deberá Permitir realizar la reserva de un automóvil| Alta |
+| VA_RF_FO_05_03 | El Sistema Deberá Permitir visualizar las reservas realizadas| Alta |
+| VA_RF_FO_05_04 | El Sistema Deberá Permitir editar o eliminar las reservas realizadas| Alta |
+| VA_RF_FO_05_05 | El Sistema Deberá Permitir proceder al pago de las reservas realizadas| Alta |
+
+
