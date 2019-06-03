@@ -5,34 +5,37 @@
 |-
 | Precondición
 | 1: El usuario debe poseer una cuenta en el sistema Vacanze.<br />
-  2: El usuario debe iniciar sesión en el sistema Vacanze.
+
+2: El usuario debe iniciar sesión en el sistema Vacanze. 
 |-
-| Condición final de exito
-| El usuario completa la reserva del automóvil.
+| Condición final de éxito
+| El usuario recibe un mensaje que indica "Reserva de vuelo realizada" con el ID de la reserva y la fecha que realizó la reserva.  
 |-
 | Condición final de fallo
-| El usuario no encuentra automóviles disponibles para la fecha seleccionada con la ubicación.
+| El usuario recibe un mensaje que indica "No se pudo realizar la reserva del vuelo" con el ID y el mensaje del error.
 |-
 | Actor principal
 | Usuario
 |-
 | Disparador
-| Se presiona el botón “Buscar”.
+| El usuario presiona "Realizar Reserva de Vuelo".
 |-
 | Escenario principal de éxito
-| 1: El usuario selecciona la opción de reserva en el menú principal de automóviles.<br />
+| 1: El usuario presiona "Realizar Reserva de Vuelo".<br />
 
-2: El usuario selecciona país y ciudad.<br />
+2: El sistema de reserva de vuelos pide los siguientes datos:<br />
 
-3: El usuario selecciona la fecha de alquiler y retorno.<br />
+3: El usuario presiona el botón Buscar.<br />
 
-4: El usuario consulta automóviles disponibles.<br />
+4: El sistema valida los datos requeridos.<br />
 
-5:  El usuario selecciona un automóvil.<br />
+5:  Muestra por pantalla los datos de la reservación del vuelo.<br />
 
-6:  El usuario ingresa sus datos en el formulario.<br />
+6:  El usuario presiona el botón Reservar.<br />
 
-7:  El usuario completa la reserva.
+7:  Se reserva el o los cupos para el vuelo escogido.<br />
+
+8:  Se devuelve el mensaje de confirmación "Reserva de vuelo realizada", junto con el ID y la fecha que realizó la reservación al usuario. 
 |-
 | Extensiones
 | 2.1: El usuario no selecciona país y ciudad, termina el caso de uso.<br />
