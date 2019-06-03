@@ -1,24 +1,24 @@
-=='''Modulo 1: Módulo de ingreso, seguridad, cambiar clave y landing page, .'''==
+=='''Modulo 12: Módulo de ingreso, seguridad, cambiar clave y landing page, .'''==
 
-==='''VA_CU_BO_01_01: Iniciar Sesión'''===
+==='''VA_CU_BO_12_01: Reservar Vuelo'''===
 {| 
 !Caso de uso
-|Ingresar al Sistema
+|Reservar Vuelo
 |- 
 !Código
-|VA_CU_BO_01_01
+|VA_CU_BO_12_01
 |- 
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-*1. El usuario debe estar registrado en el sistema.
-*2. El usuario debe ingresar un correo y una contraseña válidos.
+*1. El usuario debe poseer una cuenta en el sistema Vacanze. 
+*2. El usuario debe iniciar sesión en el sistema Vacanze.
 |-
 !Condición Final del Éxito
-|El usuario  ingresó al sistema.
+|El usuario recibe un mensaje que indica Reserva de vuelo realizada con el ID de la reserva y la fecha que realizó la reserva.
 |-
 !Condición Final de Fallo
-|El usuario no pudo ingresar al sistema.
+|El usuario recibe un mensaje que indica No se pudo realizar la reserva del vuelo con el ID y el mensaje del error. 
 |-
 !Actor Primario
 |Usuario del sistema.
