@@ -6,3 +6,9 @@
 
 **Eliminar Reclamo**
 ![Eliminar Reclamo](https://user-images.githubusercontent.com/34045912/58824883-2da41100-860b-11e9-8f00-f268d7406d04.png)
+
+**Modificar Reclamo desde el Actor Cliente**
+![Modificar Reclamo](https://user-images.githubusercontent.com/34045912/58825436-71e3e100-860c-11e9-966c-2b42b34eff7d.png))
+
+**Modificar Reclamo desde el Actor Reclamo o Admin**
+![modificar Reclamo](https://user-images.githubusercontent.com/34045912/58825443-73150e00-860c-11e9-9f7f-a13053d30ff0.png)
