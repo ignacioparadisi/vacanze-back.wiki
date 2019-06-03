@@ -49,6 +49,57 @@
 
 |}
 
+==='''VA_CU_BO_01_02: Cambio de Clave'''===
+{| 
+!Caso de uso
+|Recuperar Contraseña
+|- 
+!Código
+|VA_CU_BO_01_02
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. Usuario registrado en el sistema
+|-
+!Condición Final del Éxito
+|El Cliente cambia la contraseña y recupera la cuenta.
+|-
+!Condición Final de Fallo
+|El cliente no pudo cambiar la contraseña.
+|-
+!Actor Primario
+|Cliente del sistema.
+|-
+!Disparador
+|Usuario presiona en el enlace 'Olvidó su contraseña'.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. Usuario presiona el enlace Olvidó su contraseña.
+*2. El sistema muestra la ventana para recuperar contraseña..
+*3. El usuario introduce el correo electrónico con el cual se registró y al que se le va a enviar el correo de recuperación de contraseña y presiona la opción Aceptar.
+*4. El sistema valida que la información introducida sea la correcta.
+*5. El usuario recibe un correo con la nueva contraseña generada.
+*6. El sistema guarda la nueva contraseña
+*7. El caso de uso finaliza.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*2.1. El usuario presiona el botón Cancelar. El caso de uso finaliza.
+*4.1. La sintaxis del correo es incorrecta. Se muestra un mensaje de error y regresa al 2.3.
+*4.1.1 El sistema muestra mensaje de error y se retorna al paso 2.
+*4.2. El correo ingresado no existe en la base de datos.
+*4.2.1. El sistema muestra un mensaje de error y regresa al paso 2.
+*4.3. El usuario deja en blanco el campo del correo electrónico
+*4.3.1 El sistema muestra un mensaje de error y se retorna al paso 2.
+|-
+|-
+
+|}
+
 
 ==='''VA_CU_BO_01_03: Landing Page'''===
 {| 
