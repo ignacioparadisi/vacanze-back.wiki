@@ -46,3 +46,52 @@
 5.1: El usuario presiona el botón Cancelar
     5.1.1: El caso de uso termina.
 |}
+
+== CU-12-01 ==
+{| class="wikitable"
+! CU-12-01
+! Reservar Vuelo.
+|-
+| Precondición
+| 1: El usuario debe poseer una cuenta en el sistema Vacanze.<br />
+
+2: El usuario debe iniciar sesión en el sistema Vacanze. 
+|-
+| Condición final de éxito
+| El usuario recibe un mensaje que indica "Reserva de vuelo realizada" con el ID de la reserva y la fecha que realizó la reserva.  
+|-
+| Condición final de fallo
+| El usuario recibe un mensaje que indica "No se pudo realizar la reserva del vuelo" con el ID y el mensaje del error.
+|-
+| Actor principal
+| Usuario
+|-
+| Disparador
+| El usuario presiona "Realizar Reserva de Vuelo".
+|-
+| Escenario principal de éxito
+| 1: El usuario presiona "Realizar Reserva de Vuelo".<br />
+
+2: El sistema de reserva de vuelos pide los siguientes datos:<br />
+
+3: El usuario presiona el botón Buscar.<br />
+
+4: El sistema valida los datos requeridos.<br />
+
+5:  Muestra por pantalla los datos de la reservación del vuelo.<br />
+
+6:  El usuario presiona el botón Reservar.<br />
+
+7:  Se reserva el o los cupos para el vuelo escogido.<br />
+
+8:  Se devuelve el mensaje de confirmación "Reserva de vuelo realizada", junto con el ID y la fecha que realizó la reservación al usuario. 
+|-
+| Extensiones
+| 2.1: El usuario no suministra la información en los campos requeridos.
+    2.1.1: Se muestra un mensaje de error.
+    2.1.2: El caso de uso continua.
+2.2: El usuario presiona el botón Pagar Reservaciones. 
+    2.2.1: El caso de uso termina.
+5.1: El usuario presiona el botón Cancelar
+    5.1.1: El caso de uso termina.
+|}
