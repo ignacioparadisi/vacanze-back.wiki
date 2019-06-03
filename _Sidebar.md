@@ -15,8 +15,9 @@
    + [Especificación de Estándar](https://github.com/ignacioparadisi/vacanze-back/wiki/Requerimientos)
    + [Requerimientos Funcionales](https://github.com/ignacioparadisi/vacanze-back/wiki/Requerimientos-Funcionales)
    + [Requerimientos No Funcionales](https://github.com/ignacioparadisi/vacanze-back/wiki/Requerimientos-No-Funcionales)
-* [Casos de Uso](https://github.com/ignacioparadisi/vacanze-back/wiki/Casos-de-Uso)
-* [Diagramas de Casos de Uso](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagramas-de-Casos-de-Usos)
+* [Anexos](https://github.com/ignacioparadisi/vacanze-back/wiki/Anexos)
+   + [Casos de Uso](https://github.com/ignacioparadisi/vacanze-back/wiki/Casos-de-Uso)
+   + [Diagramas de Casos de Uso](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagramas-de-Casos-de-Usos)
 
 
 ## Documento DAS
