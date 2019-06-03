@@ -1,4 +1,4 @@
-**Consultar Reclamos**
+**Consultar Equipajes**
 ![consulta reclamo](https://user-images.githubusercontent.com/34045912/58824216-94c0c600-8609-11e9-83d6-6559f0b77b66.png)
 
 **Agregar Reclamos**
@@ -12,3 +12,9 @@
 
 **Modificar Reclamo desde el Actor Reclamo o Admin**
 ![modificar Reclamo](https://user-images.githubusercontent.com/34045912/58825443-73150e00-860c-11e9-9f7f-a13053d30ff0.png)
+
+**Consultar Reclamos**
+![consultar](https://user-images.githubusercontent.com/34045912/58825716-0d755180-860d-11e9-8b94-21343242b3ca.png)
+
+**Consultar Reclamos**
+![consultar](https://user-images.githubusercontent.com/34045912/58825721-0f3f1500-860d-11e9-9694-84496a04b89c.png)
