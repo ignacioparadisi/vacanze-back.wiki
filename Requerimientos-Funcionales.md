@@ -33,3 +33,16 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | VA_RF_BO_08_06 | El Sistema Deberá Permitir Crear una o más rutas para un Barco| Alta |
 | VA_RF_BO_08_07 | El Sistema Deberá Permitir Eliminar una ruta de un Barco| Media |
 | VA_RF_BO_08_08 | El Sistema Deberá Permitir Inhabilitar un Barco | Media |
+
+
+## Módulo 9 BackOffice
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| VA_RF_BO_09_01 | El Sistema Deberá Permitir Atender algún reclamo de equipaje perdido.| Alta |
+| VA_RF_BO_09_02 | El Sistema Deberá Permitir Consultar lista de equipajes perdidos.| Alta |
+| VA_RF_BO_09_03 | El Sistema Deberá Permitir Cambiar estatus del caso a “CERRADO” o "ABIERTO"| Alta |
+| VA_RF_BO_09_04 | El Sistema Deberá Permitir Cambiar el titulo y la descripción del caso| Media |
+| VA_RF_BO_09_05 | El Sistema Deberá Permitir Consultar casos con estado "CERRADO"| Media |
+| VA_RF_BO_09_06 | El Sistema Deberá Permitir Consultar casos con estado "ABIERTO"| Media |
+| VA_RF_BO_09_07 | El Sistema Deberá Permitir Consultar lista de equipajes con estado "EXTRAVIADO"| Alta |
+| VA_RF_BO_09_08 | El Sistema Deberá Permitir Consultar lista de equipajes perdidos con estado "RECLAMADO" | Media |
