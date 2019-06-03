@@ -2,7 +2,7 @@
 
 ==='''VA_CU_BO_12_01: Reservar Vuelo'''===
 {| class="wikitable"
-! CU-12-01
+! VA_CU_BO_12_01
 ! Reservar Vuelo.
 |-
 | Precondición
@@ -51,7 +51,7 @@
 
 ==='''VA_CU_BO_12_02: Consultar Reservaciones'''===
 {| class="wikitable"
-! CU-12-01
+! VA_CU_BO_12_02
 ! Consultar Reservaciones.
 |-
 | Precondición
