@@ -95,13 +95,13 @@
 |}
 
 
-==='''VA_CU_BO_06_06: Consultar hoteles'''===
+==='''VA_CU_BO_06_03: Consultar hoteles'''===
 {|
 !Caso de Uso
 |Consultar hoteles
 |-
 !Código
-|VA_CU_BO_06_06 
+|VA_CU_BO_06_03 
 |-
 !colspan="2"|Precondiciones
 |-
@@ -134,13 +134,13 @@
 |}
 
 
-==='''VA_CU_BO_06_07: Consultar hoteles por país y ciudad'''===
+==='''VA_CU_BO_06_04: Consultar hoteles por país y ciudad'''===
 {|
 !Caso de Uso
 |Consultar hoteles por país y ciudad
 |-
 !Código
-|VA_CU_BO_06_07 
+|VA_CU_BO_06_04 
 |-
 !colspan="2"|Precondiciones
 |-
@@ -174,13 +174,13 @@
 |}
 
 
-==='''VA_CU_BO_06_08: Eliminar Hotel'''===
+==='''VA_CU_BO_06_05: Eliminar Hotel'''===
 {|
 !Caso de Uso
 |Eliminar Hotel
 |-
 !Código
-|VA_CU_BO_06_08 
+|VA_CU_BO_06_05 
 |-
 !colspan="2"|Precondiciones
 |-
@@ -218,13 +218,13 @@
 |}
 
 
-==='''VA_CU_BO_06_09: Activar Hotel'''===
+==='''VA_CU_BO_06_06: Activar Hotel'''===
 {|
 !Caso de Uso
 |Activar hotel
 |-
 !Código
-|VA_CU_BO_06_09
+|VA_CU_BO_06_06
 |-
 !colspan="2"|Precondiciones
 |-
@@ -261,13 +261,13 @@
 |}
 
 
-==='''VA_CU_BO_06_10: Desactivar Hotel'''===
+==='''VA_CU_BO_06_07: Desactivar Hotel'''===
 {|
 !Caso de Uso
 |Desactivar hotel
 |-
 !Código
-|VA_CU_BO_06_10
+|VA_CU_BO_06_07
 |-
 !colspan="2"|Precondiciones
 |-
