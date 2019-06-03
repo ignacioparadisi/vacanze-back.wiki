@@ -1,0 +1,48 @@
+== CU-13-01 ==
+{| class="wikitable"
+! CU-13-01
+! Reservar VUELO (ESTAMOS TRABAJANDO).
+|-
+| Precondición
+| El usuario presiona el botón “Reservar Automóvil.”
+|-
+| Condición final de exito
+| El usuario completa la reserva del automóvil.
+|-
+| Condición final de fallo
+| El usuario no encuentra automóviles disponibles para la fecha seleccionada con la ubicación.
+|-
+| Actor principal
+| Usuario
+|-
+| Disparador
+| Se presiona el botón “Buscar”.
+|-
+| Escenario principal de éxito
+| 1: El usuario selecciona la opción de reserva en el menú principal de automóviles.<br />
+
+2: El usuario selecciona país y ciudad.<br />
+
+3: El usuario selecciona la fecha de alquiler y retorno.<br />
+
+4: El usuario consulta automóviles disponibles.<br />
+
+5:  El usuario selecciona un automóvil.<br />
+
+6:  El usuario ingresa sus datos en el formulario.<br />
+
+7:  El usuario completa la reserva.
+|-
+| Extensiones
+| 2.1: El usuario no selecciona país y ciudad, termina el caso de uso.<br />
+
+3.1: El usuario no selecciona fecha de alquiler y retorno, termina el caso de uso.<br />
+
+4.1: El usuario no consigue automóviles disponibles, termina el caso de uso.<br />
+
+5.1: El usuario no selecciona un automóvil, termina el caso de uso.<br />
+
+6.1: El usuario no ingresa sus datos del formulario, termina el caso de uso.<br />
+
+7.1: El usuario no completa la reserva, termina el caso de uso.<br />
+|}
