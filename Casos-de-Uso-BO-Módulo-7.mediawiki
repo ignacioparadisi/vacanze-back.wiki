@@ -216,10 +216,10 @@
 |}
 
 
-==='''VA_CU_BO_07_06: Activar Restaurante'''===
+==='''VA_CU_BO_07_06: Cambiar Estado de un Restaurante'''===
 {|
 !Caso de Uso
-|Activar Restaurante
+|Cambiar Estado de un Restaurante
 |-
 !Código
 |VA_CU_BO_07_06
@@ -228,19 +228,19 @@
 |-
 |colspan="2"|
 #Se debe haber iniciado sesión como administrador.
-#Se debe tener al menos un restaurante registrado en el sistema para ser Activado.
+#Se debe tener al menos un restaurante registrado en el sistema para cambiar su estado.
 |-
 !Condición Final del Éxito
-|Se modifica la información del restaurante en la base de datos cambiando su estatus a “activo”.
+|Se modifica la información del restaurante en la base de datos cambiando su estado.
 |-
 !Condición Final de Fallo
-|El administrador recibe un mensaje diciendo “Error al cambiar el estatus del restaurante”, y el hotel no es activado.
+|El administrador recibe un mensaje diciendo “Error al Cambiar el Estatus del Restaurante”, y el restaurante no cambia su estado.
 |-
 !Actor Primario
 |Administrador.
 |-
 !Disparador
-|El administrador selecciona el checkbox para activar el restaurante.
+|El administrador selecciona el checkbox para cambiar el estado del restaurante.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
