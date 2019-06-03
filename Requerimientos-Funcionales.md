@@ -52,13 +52,18 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 
 ## FrontOffice
 
-### Módulo 5 : gestión de reserva de automóviles.
+### Módulo 5 : Gestión de reserva de automóviles.
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
 | VA_RF_FO_05_01 | El Sistema Deberá Permitir buscar automóviles por país, ciudad y fecha | Alta |
 | VA_RF_FO_05_02 | El Sistema Deberá Permitir realizar la reserva de un automóvil| Alta |
 | VA_RF_FO_05_03 | El Sistema Deberá Permitir visualizar las reservas realizadas| Alta |
 | VA_RF_FO_05_04 | El Sistema Deberá Permitir editar o eliminar las reservas realizadas| Alta |
-| VA_RF_FO_05_05 | El Sistema Deberá Permitir proceder al pago de las reservas realizadas| Alta |
 
-
+### Módulo 6 : Gestión de reserva de habitación de hotel.
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| VA_RF_FO_06_01 | El Sistema Deberá Permitir buscar Habitaciones por país, ciudad y fecha | Alta |
+| VA_RF_FO_06_02 | El Sistema Deberá Permitir realizar la reserva de una habitación| Alta |
+| VA_RF_FO_06_03 | El Sistema Deberá Permitir visualizar las reservas realizadas| Alta |
+| VA_RF_FO_06_04 | El Sistema Deberá Permitir editar o eliminar las reservas realizadas| Alta |
