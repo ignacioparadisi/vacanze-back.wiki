@@ -134,10 +134,10 @@
 |}
 
 
-==='''VA_CU_BO_06_07: Consultar hoteler por país y ciudad'''===
+==='''VA_CU_BO_06_07: Consultar hoteles por país y ciudad'''===
 {|
 !Caso de Uso
-|Consultar hoteler por país y ciudad
+|Consultar hoteles por país y ciudad
 |-
 !Código
 |VA_CU_BO_06_07 
