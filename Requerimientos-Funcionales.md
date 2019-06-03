@@ -20,3 +20,16 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | VA_RF_BO_06_02 | El Sistema Deberá Permitir Crear un Hotel | Alta |
 | VA_RF_BO_06_03 | El Sistema Deberá Permitir Modificar un Hotel | Alta |
 | VA_RF_BO_06_04 | El Sistema Deberá Permitir Eliminar un Hotel | Media |
+
+
+## Módulo 8 BackOffice
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| VA_RF_BO_08_01 | El Sistema Deberá Permitir el Ver los Barcos| Alta |
+| VA_RF_BO_08_02 | El Sistema Deberá Permitir Crear un Barco| Alta |
+| VA_RF_BO_08_03 | El Sistema Deberá Permitir Modificar un Barco| Alta |
+| VA_RF_BO_08_04 | El Sistema Deberá Permitir Eliminar un Barco| Media |
+| VA_RF_BO_08_05 | El Sistema Deberá Permitir el Ver las rutas de un Barco| Alta |
+| VA_RF_BO_08_06 | El Sistema Deberá Permitir Crear una o más rutas para un Barco| Alta |
+| VA_RF_BO_08_07 | El Sistema Deberá Permitir Eliminar una ruta de un Barco| Media |
+| VA_RF_BO_08_08 | El Sistema Deberá Permitir Inhabilitar un Barco | Media |
