@@ -234,7 +234,7 @@
 |Se modifica la información del restaurante en la base de datos cambiando su estado.
 |-
 !Condición Final de Fallo
-|El administrador recibe un mensaje diciendo “Error al Cambiar el Estatus del Restaurante”, y el restaurante no cambia su estado.
+|El administrador recibe un mensaje diciendo “Error Actualizando el Estatus del Restaurante”, y el restaurante no cambia su estado.
 |-
 !Actor Primario
 |Administrador.
@@ -245,7 +245,7 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El administrador de restaurantes selecciona el checkbox para activar el restaurante.
+#El administrador de restaurantes selecciona el checkbox correspondiente al estado al que se quiere cambiar el restaurante.
 #El sistema pide al administrador confirmar la acción.
 #El administrador selecciona la opción “Confirmar”.
 #El sistema presenta un mensaje de cambio de estatus completado.
@@ -254,49 +254,6 @@
 |-
 |colspan="2"|
 2.1. El administrador selecciona la opción “Cancelar”. Se termina el caso de uso.<br/>
-3.1. Si ocurre un error eliminando, el sistema presenta un mensaje.<br/>
-|-
-|}
-
-
-==='''VA_CU_BO_07_07: Desactivar Restaurante'''===
-{|
-!Caso de Uso
-|Desactivar Restaurante
-|-
-!Código
-|VA_CU_BO_07_07
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#Se debe haber iniciado sesión como administrador.
-#Se debe tener al menos un restaurante registrado en el sistema para ser Desactivado.
-|-
-!Condición Final del Éxito
-|Se modifica la información del restaurante en la base de datos cambiando su estatus a “Inactivo”.
-|-
-!Condición Final de Fallo
-|El administrador recibe un mensaje diciendo “Error al Cambiar el Estatus del Restaurante”, y el restaurante no es desactivado.
-|-
-!Actor Primario
-|Administrador.
-|-
-!Disparador
-|El administrador selecciona el checkbox para desactivar el restaurante.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El administrador de restaurantes selecciona el checkbox para desactivar el restaurante.
-#El sistema pide al administrador confirmar la acción.
-#El administrador selecciona la opción “Confirmar”.
-#El sistema presenta un mensaje de cambio de estatus completado.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-2.1. El administrador selecciona la opción “Cancelar”. Se termina el caso de uso.<br/>
-3.1. Si ocurre un error eliminando, el sistema presenta un mensaje.<br/>
+3.1. Si ocurre un error cambiando el estado, el sistema presenta un mensaje diciendo "Error Actualizando el Estatus de Restaurante".<br/>
 |-
 |}
