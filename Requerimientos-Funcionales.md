@@ -44,9 +44,8 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | VA_RF_BO_09_04 | El Sistema Deberá Permitir Cambiar el titulo y la descripción del caso| Media |
 | VA_RF_BO_09_05 | El Sistema Deberá Permitir Consultar casos con estado "CERRADO"| Media |
 | VA_RF_BO_09_06 | El Sistema Deberá Permitir Consultar casos con estado "ABIERTO"| Media |
-| VA_RF_BO_09_07 | El Sistema Deberá Permitir Consultar lista de equipajes con estado "EXTRAVIADO"| Alta |
-| VA_RF_BO_09_08 | El Sistema Deberá Permitir Consultar lista de equipajes perdidos con estado "RECLAMADO", "EXTRAVIADO" y "ENCONTRADO" | Media |
-| VA_RF_BO_09_09 | El Sistema Deberá Permitir Consultar lista de equipajes con el serial del Equipaje | Alta |
-| VA_RF_BO_09_10 | El Sistema Deberá Permitir Consultar lista de equipajes con un documento de identidad | Alta |
-| VA_RF_BO_09_11 | El Sistema Deberá Permitir Registrar casos de equipajes perdidos solo a los usuarios con el rol "Cliente" | Alta|
-| VA_RF_BO_09_12 | El Sistema Deberá Permitir Consultar reclamos hechos por el usuario autenticado | Alta|
+| VA_RF_BO_09_07 | El Sistema Deberá Permitir Consultar lista de equipajes perdidos con estado "RECLAMADO", "EXTRAVIADO" y "ENCONTRADO" | Alta |
+| VA_RF_BO_09_08 | El Sistema Deberá Permitir Consultar lista de equipajes con el serial del Equipaje | Alta |
+| VA_RF_BO_09_09 | El Sistema Deberá Permitir Consultar lista de equipajes con un documento de identidad | Alta |
+| VA_RF_BO_09_10 | El Sistema Deberá Permitir Registrar casos de equipajes perdidos solo a los usuarios con el rol "Cliente" | Alta|
+| VA_RF_BO_09_11 | El Sistema Deberá Permitir Consultar reclamos hechos por el usuario autenticado | Alta|
