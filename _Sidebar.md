@@ -1,6 +1,6 @@
 ## Índice
 ## Documento ERS
-* [Introducción](https://github.com/ignacioparadisi/vacanze-back/wiki/Introducci%C3%B3n)
+* [Introducción](https://github.com/ignacioparadisi/vacanze-back/wiki/Prop%C3%B3sito)
    + [Propósito](https://github.com/ignacioparadisi/vacanze-back/wiki/Prop%C3%B3sito)
    + [Ámbito del Sistema](https://github.com/ignacioparadisi/vacanze-back/wiki/Prop%C3%B3sito)
    + [Definiciones, Acrónimos y Abreviaciones](https://github.com/ignacioparadisi/vacanze-back/wiki/Prop%C3%B3sito)
