@@ -1,6 +1,6 @@
-== CU-13-01 ==
+== VA_CU_FO_05_01 ==
 {| class="wikitable"
-! CU-13-01
+! VA_CU_FO_05_01
 ! Reservar Automóvil.
 |-
 | Precondición
