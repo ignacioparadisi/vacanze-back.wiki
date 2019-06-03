@@ -59,9 +59,6 @@ Frontoffice:
 | 7 |Módulo para la gestión de reserva de restaurante| Nathaly Bakerian | 14 | 
 | 7 |Módulo para la gestión de reserva de restaurante | Carlos Sanoja | 14 | 
 | 7 |Módulo para la gestión de reserva de restaurante | Ederson Moncada | 14 | 
-| 8 |Módulo para la gestión de reserva de cruceros | Nathaly Bakerian | 14 | 
-| 8 |Módulo para la gestión de reserva de cruceros | Carlos Sanoja | 14 | 
-| 8 |Módulo para la gestión de reserva de cruceros | Ederson Moncada | 14 |
 
 
 
