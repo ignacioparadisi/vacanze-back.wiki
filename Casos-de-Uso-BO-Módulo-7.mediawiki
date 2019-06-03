@@ -30,7 +30,7 @@
 |-
 |colspan="2"|
 #El administrador de restaurantes selecciona el símbolo “+”.
-#El sistema presenta un formulario para introducir los datos del restaurante, con dos opciones “Cuardar” y “Cancelar”.
+#El sistema presenta un formulario para introducir los datos del restaurante, con dos opciones “Guardar” y “Cancelar”.
 #El administrador llena los campos del formulario.
 #El administrador selecciona la opción “Guardar”.
 #El sistema valida los datos recibidos y los almacena.
@@ -95,13 +95,13 @@
 |}
 
 
-==='''VA_CU_BO_07_06: Consultar Restaurantes'''===
+==='''VA_CU_BO_07_03: Consultar Restaurantes'''===
 {|
 !Caso de Uso
 |Consultar Restaurantes
 |-
 !Código
-|VA_CU_BO_07_06 
+|VA_CU_BO_07_03 
 |-
 !colspan="2"|Precondiciones
 |-
@@ -134,13 +134,13 @@
 |}
 
 
-==='''VA_CU_BO_07_07: Consultar Restaurantes por País y por Ciudad'''===
+==='''VA_CU_BO_07_04: Consultar Restaurantes por País y por Ciudad'''===
 {|
 !Caso de Uso
 |Consultar Restaurantes por País y por Ciudad
 |-
 !Código
-|VA_CU_BO_07_07 
+|VA_CU_BO_07_04
 |-
 !colspan="2"|Precondiciones
 |-
@@ -174,13 +174,13 @@
 |}
 
 
-==='''VA_CU_BO_07_08: Eliminar Restaurante'''===
+==='''VA_CU_BO_07_05: Eliminar Restaurante'''===
 {|
 !Caso de Uso
 |Eliminar Restaurante
 |-
 !Código
-|VA_CU_BO_07_08 
+|VA_CU_BO_07_05 
 |-
 !colspan="2"|Precondiciones
 |-
@@ -218,13 +218,13 @@
 |}
 
 
-==='''VA_CU_BO_07_09: Activar Restaurante'''===
+==='''VA_CU_BO_07_06: Activar Restaurante'''===
 {|
 !Caso de Uso
 |Activar Restaurante
 |-
 !Código
-|VA_CU_BO_07_09
+|VA_CU_BO_07_06
 |-
 !colspan="2"|Precondiciones
 |-
@@ -261,13 +261,13 @@
 |}
 
 
-==='''VA_CU_BO_07_10: Desactivar Restaurante'''===
+==='''VA_CU_BO_07_07: Desactivar Restaurante'''===
 {|
 !Caso de Uso
 |Desactivar Restaurante
 |-
 !Código
-|VA_CU_BO_07_10
+|VA_CU_BO_07_07
 |-
 !colspan="2"|Precondiciones
 |-
