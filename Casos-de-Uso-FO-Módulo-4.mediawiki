@@ -39,16 +39,10 @@
 |-
 | Extensiones
 | 2.1: El usuario no suministra la información en los campos requeridos.<br />
-
-   2.1.1: Se muestra un mensaje de error.
-
-   2.1.2: El caso de uso continua.
-
+    2.1.1: Se muestra un mensaje de error.
+    2.1.2: El caso de uso continua.
 2.2: El usuario presiona el botón Pagar Reservaciones.<br /> 
-
-   2.2.1: El caso de uso termina.
-
+    2.2.1: El caso de uso termina.
 5.1: El usuario presiona el botón Cancelar<br />
-
-   5.1.1: El caso de uso termina.
+    5.1.1: El caso de uso termina.
 |}
