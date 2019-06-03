@@ -25,8 +25,6 @@
 * [Representación Arquitectónica](https://github.com/ignacioparadisi/vacanze-back/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica)
 * [Metas de la Arquitectura y Restricciones](https://github.com/ignacioparadisi/vacanze-back/wiki/Metas-de-la-Arquitectura-y-Restricciones)
 * [Vista Lógica](https://github.com/ignacioparadisi/vacanze-back/wiki/Vista-L%C3%B3gica)
-* [Casos de Uso](https://github.com/ignacioparadisi/vacanze-back/wiki/Casos-de-Uso)
-* [Diagramas de Casos de Uso](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagramas-de-Casos-de-Usos)
 * [Diagrama ER](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-ER)
 * [Diagrama de Clases](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-de-Clases)
 * [Diagrama de Secuencia](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-de-Secuencia)
