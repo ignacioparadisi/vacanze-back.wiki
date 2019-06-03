@@ -254,6 +254,6 @@
 |-
 |colspan="2"|
 2.1. El administrador selecciona la opción “Cancelar”. Se termina el caso de uso.<br/>
-3.1. Si ocurre un error cambiando el estado, el sistema presenta un mensaje diciendo "Error Actualizando el Estatus de Restaurante".<br/>
+3.1. Si ocurre un error cambiando el estado, el sistema presenta un mensaje diciendo "Error Actualizando el Estatus del Restaurante".<br/>
 |-
 |}
