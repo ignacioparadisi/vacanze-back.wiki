@@ -32,15 +32,15 @@ Con un código de error dependiendo del error.
 |colspan="2"|
 *1. El usuario presiona el botón de Comprar boletos.
 *2. El sistema solicita los siguientes datos: 
-* Tipo de vuelo (ida y vuelta, solo ida)
-* Origen
-* Destino
-* Fechas
-* Pasajeros
-* Ofertas
-* Tipo de pago
-* Datos de tarjeta
-* Correo del usuario
+  * Tipo de vuelo (ida y vuelta, solo ida)
+  * Origen
+  * Destino
+  * Fechas
+  * Pasajeros
+  * Ofertas
+  * Tipo de pago
+  * Datos de tarjeta
+  * Correo del usuario
 *3. El sistema valida los datos obtenidos.
 *4. Se confirma la transacción y se genera un token de la transacción.
 *5. Se devuelve la respuesta.
@@ -95,13 +95,13 @@ del error.
 |colspan="2"|
 *1. El usuario presiona el botón de Registrar Check-in
 *2 El sistema solicita los siguientes datos de la reserva:
-* Datos del usuario que reservo:
-* Pasaporte
-* Numero tarjeta
-* Id de transacción de la reservación(opcional)
-* Id de compra de boleto(opcional)
-* Nombre y Apellido
-* correo
+  * Datos del usuario que reservo:
+  * Pasaporte
+  * Numero tarjeta
+  * Id de transacción de la reservación(opcional)
+  * Id de compra de boleto(opcional)
+  * Nombre y Apellido
+  * correo
 *3. El sistema valida los datos obtenidos.
 *4. Se confirma la transacción y se genera un token de la transacción
 *5. Se devuelve la respuesta
@@ -150,11 +150,11 @@ dependiendo del error.
 |-
 |colspan="2"|
 *1. El usuario llena un formulario con los siguientes datos:
-* Cantidad de equipajes
-* Pasaporte
-* Nombre de Dueño
-* Nombre de registrante
-* Fecha de registro
+  * Cantidad de equipajes
+  * Pasaporte
+  * Nombre de Dueño
+  * Nombre de registrante
+  * Fecha de registro
 *2. El Sistema valida los datos ingresados
 *3. Se confirma la transacción y se genera un token de la transacción
 *4. Se devuelve la respuesta
