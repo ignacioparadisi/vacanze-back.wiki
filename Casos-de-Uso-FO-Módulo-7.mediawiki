@@ -45,3 +45,46 @@
 |-
 |-
 |}
+
+==='''VA_CU_FO_07_02: Eliminar Reserva de Restaurante'''===
+{|
+!Caso de uso	
+|Eliminar Reserva de Restaurante
+|-
+!Código
+|VA_CU_FO_07_02
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1.	El usuario debe estar registrado y haber iniciado sesión en el sistema.
+|-
+!Condición Final de Éxito
+|El usuario recibe un mensaje que indica que la Reserva de restaurante fue eliminada satisfactoriamente.
+|-
+!Condición Final de Fallo
+|El usuario no logra eliminar la reserva de restaurante.
+|- 
+!Actor Primario	
+|Usuario
+|-
+!Disparador
+|El usuario presiona en Consultar Reservas
+|-
+!colspan="2"|Escenario principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario presiona el botón Consultar Reservas
+*2. El sistema muestra todas las reservas que tiene asociada a el usuario.
+*3. El usuario presiona el botón "Eliminar" en la tabla de reservas de restaurantes.
+*4. El sistema muestra un mensaje de confirmación para eliminar la reserva.
+*5. El usuario confirma la acción de borrar la reserva.
+*6. El sistema borra la reserva seleccionada y muestra un mensaje de Reserva eliminada satisfactoriamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+* N/A.
+|-
+|-
+|}
