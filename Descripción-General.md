@@ -17,6 +17,7 @@ Las funciones del sistema ***Vacanze*** se separan en dos tipos, las **BackOffic
 * **Gestión del diario del viaje.**
 * **Gestión de compra o pago de reservaciones.**
 * **Gestión de reserva de vuelos.**
+Este modulo se encarga de realizar la reservación de un vuelo por un usuario para ir a un destino en particular. 
 * **Gestión de reserva de automóviles.**  
 Este modulo se encarga de la reserva de automóviles por ciudad.
 * **Gestión de reserva de habitación de hotel.**  
