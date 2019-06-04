@@ -25,39 +25,6 @@ EXTENSIONES
 1: el equipaje no existe
 1.2 el caso de uso termina
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Caso de uso: Va_CU_BO_09_02-Eliminar Reclamo 
 ---------------------------------------------------- 
 INFORMACION CARACTERISTICA 
@@ -82,3 +49,46 @@ EXTENSIONES
 2.2 El caso de uso termina
 a
 
+==='''VA_CU_BO_09_03: Modificar reclamo'''===
+{
+!Caso de Uso
+|Modificar reclamo
+|-
+!Código
+|VA_CU_BO_06_03 
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Se debe haber iniciado sesión como administrador.
+#El reclamo cuya información se quiere modificar debe estar registrado en el sistema.
+#El adminitrador debe haber realizado un reclamo previamente.
+|-
+!Condición Final del Éxito
+|Se almacenan los cambios en la base de datos y el administrador recibe un mensaje de exito.
+|-
+!Condición Final de Fallo
+|El administrador recibe un mensaje diciendo “Error” incluyendo la causa de cada error.
+|-
+!Actor Primario
+|Administrador.
+|-
+!Disparador
+|El administrador selecciona la opción de actualizar estatus de reclamo.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El administrador selecciona la opción de actualizar reclamo.
+#El sistema presenta el formulario de edición con la información almacenada para modificar el cada campo y dos opciones “guardar” y “cancelar” en forma de botón.
+#El administrador presiona el botón “guardar”.
+#El sistema valida los datos obtenidos y los almacena.
+#El sistema presenta el mensaje de "status modificado exitosamente”.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+El administrador puede seleccionar la opción “cancelar” y devolverse a la pantalla anterior.<br/>
+El sistema puede encontrar errores al almacenar, en dado caso se presenta un mensaje por cada error y su causa.<br/>
+|-
+|}
