@@ -4,7 +4,6 @@
    + [Propósito](https://github.com/ignacioparadisi/vacanze-back/wiki/Introducción)
    + [Ámbito del Sistema](https://github.com/ignacioparadisi/vacanze-back/wiki/Introducción)
    + [Definiciones, Acrónimos y Abreviaciones](https://github.com/ignacioparadisi/vacanze-back/wiki/Introducción)
-   + [Referencias](https://github.com/ignacioparadisi/vacanze-back/wiki/Introducción)
    + [Visión general del documento](https://github.com/ignacioparadisi/vacanze-back/wiki/Introducción)
 * [Descripción General](https://github.com/ignacioparadisi/vacanze-back/wiki/Descripci%C3%B3n-General)
    + [Perspectiva del Producto](https://github.com/ignacioparadisi/vacanze-back/wiki/Descripci%C3%B3n-General)
