@@ -23,7 +23,7 @@ Este modulo se encarga de la reserva de automóviles por ciudad.
 * **Gestión de reserva de habitación de hotel.**  
 Este modulo se encarga de la reserva de habitaciones de hotel por ciudad.
 * **Gestión de reserva de restaurante.**
-* **Gestión de reserva de cruceros.**
+Este módulo se encarga de realizar las reservas de restaurantes de una ciudad en una fecha y hora especificada junto con la cantidad de personas que asistirán a dicha reservación.
 # Características del Usuario
 Los usuarios del sistema serán todas aquellas personas que busquen una manera cómoda e integral de planificar sus vacaciones, reservas y transporte.
 # Restricciones
