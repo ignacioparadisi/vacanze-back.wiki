@@ -1,4 +1,4 @@
-A continuación de describen los requerimientos no funcionales.
+A continuación se describen los requerimientos no funcionales.
 
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
