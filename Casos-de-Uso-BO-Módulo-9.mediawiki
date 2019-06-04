@@ -10,8 +10,9 @@
 |recondiciones: el usuario debe tener un equipaje extraviado| 
 |Condición final de éxito: Hacer el reclamo de su equipaje extraviado| 
 |Condición final de fallo: No reclama su equipaje perdido |
-|Actor primario: Cliente |
-|Disparador: se selecciona crear reclamo ||-
+|Actor primario: Cliente |-
+!Disparador
+| se selecciona crear reclamo ||-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
@@ -26,15 +27,25 @@
 |colspan="2"|
 1: el equipaje no existe
 1.2 el caso de uso termina
+|-
 
+|}
 Caso de uso: Va_CU_BO_09_02-Eliminar Reclamo 
+{| 
+!Caso de uso
+|Eliminar un reclamo
+|- 
+!Código
+|Va_CU_BO_09_02
+|- 
 ---------------------------------------------------- 
 INFORMACION CARACTERISTICA 
 Precondiciones: el usuario tiene un reclamo 
 Condición final de éxito: Eliminar el reclamo
 Condición final de fallo: No reclama su equipaje perdido 
-Actor primario: Cliente, Reclamo y Administrador 
-Disparador: se selecciona el reclamo y se marca eliminar
+Actor primario: Cliente, Reclamo y Administrador |-
+!Disparador
+|se selecciona el reclamo y se marca eliminar
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -52,12 +63,10 @@ Disparador: se selecciona el reclamo y se marca eliminar
 1.1	el caso de uso termina
 2: El usuario no envía los datos
 2.2 El caso de uso termina
+|-
+|-
 
-
-
-
-
-==='''VA_CU_BO_09_03: Modificar reclamo'''===
+|}
 {
 !Caso de Uso
 |Modificar reclamo
