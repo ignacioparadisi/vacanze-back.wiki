@@ -2,7 +2,7 @@
 ![Agregar Restaurante](https://i.imgur.com/gpoFgVL.png)
 
 ## VA_CU_BO_07_02: Modificar Restaurante
-Este caso de uso también incluye VA_CU_BO_07_06 (Cambiar Estado de un Restaurante)
+Este caso de uso también incluye `VA_CU_BO_07_06 (Cambiar Estado de un Restaurante)`
 ![Modificar Restaurante](https://i.imgur.com/dIoasls.png)
 
 ## VA_CU_BO_07_03: Consultar Restaurante
