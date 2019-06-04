@@ -1,4 +1,4 @@
-=='''Modulo 9: Módulo para la gestión de Reclamos de perdidas de equipaje.'''==
+=="Modulo 9: Módulo para la gestión de Reclamos de perdidas de equipaje."==
 {| 
 !Caso de uso
 |Agregar un reclamo
