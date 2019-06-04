@@ -1,4 +1,4 @@
-## Va_CU_BO_02_01: Registrar Usuario Cliente
+## Va_CU_BO_02_01: Registrar Usuario Cliente y Va_CU_BO_02_04: Crear Usuario Empleado
 
 ![Agregar usuario](https://imgur.com/hk18IgN.jpg)
 
