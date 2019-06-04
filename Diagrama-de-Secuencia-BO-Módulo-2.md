@@ -4,7 +4,7 @@
 
 ## Va_CU_BO_02_02: Revisar Perfil de Usuario
 
-![Consultar Usuario](https://i.imgur.com/DHzkSLL.png)
+![Consultar Usuario](https://imgur.com/SLEDx8Q.jpg)
 
 ## Va_CU_BO_02_03: Modificar Perfil de Usuario y VA_CU_BO_02_06: Modificar Usuario Empleado
 
