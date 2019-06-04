@@ -33,7 +33,7 @@
 *4.El sistema mostrara a continuación una lista de restaurantes disponibles según la información que provisionó
 *5. El usuario selecciona el restaurante de su preferencia
 *6. El sistema valida los datos suministrados por el usuario y realiza la reserva en el restaurante seleccionado
-*7. Se regresa un mensaje de reserva de restaurante satisfactoria
+*7. El sistema muestra un mensaje de reserva de restaurante satisfactoria
 |-
 !colspan="2"|Extensiones
 |-
