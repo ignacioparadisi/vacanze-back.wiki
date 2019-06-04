@@ -60,6 +60,14 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 
 ## FrontOffice
 
+### Módulo 4 : Gestión de reserva de vuelos.
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| VA_RF_FO_04_01 | El Sistema Deberá Permitir buscar vuelos por país, ciudad y fecha | Alta |
+| VA_RF_FO_04_02 | El Sistema Deberá Permitir realizar la reserva de un vuelo| Alta |
+| VA_RF_FO_04_03 | El Sistema Deberá Permitir consultar las reservas de vuelos realizadas| Alta |
+| VA_RF_FO_04_04 | El Sistema Deberá Permitir eliminar las reservas de vuelos realizadas| Alta |
+
 ### Módulo 5 : Gestión de reserva de automóviles.
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
