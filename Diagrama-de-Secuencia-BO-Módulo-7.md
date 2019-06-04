@@ -11,5 +11,5 @@ Este caso de uso también incluye VA_CU_BO_07_06 (Cambiar Estado de un Restauran
 ## VA_CU_BO_07_04: Consultar Restaurante por País y por Ciudad
 ![Consultar Restaurante por País y por Ciudad](https://i.imgur.com/LkpKqIj.png)
 
-## VA_CU_BO_06_05: Eliminar Restaurante
+## VA_CU_BO_07_05: Eliminar Restaurante
 ![Eliminar Restaurante](https://i.imgur.com/kPEwdf5.png)
