@@ -41,8 +41,7 @@
 |colspan="2"|
 3.1. El usuario selecciona la opción “Cancelar”. Se termina el caso de uso.<br/>
 6.1. Si hay errores el sistema presenta un mensaje por cada error indicando la razón de cada uno.<br/>
-6.2. El administrador modifica los campos incorrectos.<br/>
-6.3. El sistema se vuelve al paso 5.
+6.2. El administrador se regresa al paso 3.
 |-
 |}
 
@@ -66,7 +65,7 @@
 |Se almacenan los cambios en la base de datos y el administrador de restaurante recibe un mensaje diciendo “Restaurante actualizado”.
 |-
 !Condición Final de Fallo
-|El administrador recibe un mensaje diciendo “Error al actualizar restaurante” indicando los campos donde se produjo el error.
+|El administrador recibe un mensaje diciendo “Error al Actualizar Restaurante” indicando los campos donde se produjo el error.
 |-
 !Actor Primario
 |Administrador.
@@ -82,13 +81,14 @@
 #El administrador rellena los campos que desea modificar.
 #El administrador presiona el botón “Guardar”.
 #El sistema valida los datos obtenidos y los almacena.
-#El sistema presenta el mensaje “Restaurante actualizado”.
+#El sistema presenta el mensaje “Restaurante Actualizado”.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-4.1 El administrador puede seleccionar la opción “Cancelar”.Se termina el caso de uso.<br/>
-6.1 Si hay errores el sistema presenta un mensaje por cada error indicando la razón de cada uno. El administrador se regresa al paso 3.<br/>
+4.1 El administrador puede seleccionar la opción “Cancelar”. Se termina el caso de uso.<br/>
+6.1 Si hay errores el sistema presenta un mensaje por cada error indicando la razón de cada uno.<br/>
+6.2 El administrador se regresa al paso 3.
 |-
 |}
 
