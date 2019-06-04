@@ -1,0 +1,191 @@
+=='''Módulo 5: Gestión de Automóviles por Ciudad.'''==
+
+==='''VA_CU_BO_05_01: Consultar Automóvil por Ciudad'''===
+{| 
+!Caso de uso
+|Consultar Automóvil por Ciudad
+|- 
+!Código
+|VA_CU_BO_05_01
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe haber iniciado sesión como administrador de automóviles en el sistema.
+*2. El o los automóviles a consultar deben estar registrados en el sistema
+*3. El administrador conoce la ciudad donde trabaja(n) el(o los) automóviles(s).
+|-
+!Condición Final del Éxito
+|El administrador podrá visualizar el o los automóviles.
+|-
+!Condición Final de Fallo
+|El administrador no podrá visualizar el o los automóviles.
+|-
+!Actor Primario
+|Administrador del sistema
+|-
+!Disparador
+|El administrador presiona el botón Llenar lista.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El administrador selecciona la ciudad donde sabe que se encuentra el automóvil, este puede condicionar la búsqueda ingresando la matrícula a buscar, la cantidad de pasajeros y/o el estado del automóvil, que puede ser disponible o reservado.
+*2. El sistema utiliza la ciudad escogida, y en caso de aplicar, los detalles adicionales para simplificar la búsqueda para llenar la tabla de automóviles.
+*3. El Caso de Uso finaliza.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*1.1. El Administrador sale de la ventana. El caso de uso termina.
+*1.2. El administrador intenta buscar sin escoger una ciudad como referencia.
+*2.1. La ciudad no era la correcta, o los detalles para simplificar la búsqueda se ingresaron de manera incorrecta.
+
+|-
+|-
+
+|}
+
+==='''VA_CU_BO_05_02: Registrar  Automóvil'''===
+{| 
+!Caso de uso
+|Registrar  Automóvil
+|- 
+!Código
+|VA_CU_BO_05_02
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe haber iniciado sesión como administrador de automóviles en el sistema.
+|-
+!Condición Final del Éxito
+|El administrador podrá registrar un automóvil.
+|-
+!Condición Final de Fallo
+|El administrador no pudo registrar un automóvil.
+|-
+!Actor Primario
+|Administrador del sistema.
+|-
+!Disparador
+|El Administrador presiona el botón 'Registrar Automóvil'.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El administrador presiona el botón 'Registrar nuevos autos' en el sidebar.
+*2. El sistema muestra los campos a llenar.
+*3. El administrador selecciona e ingresa los datos del carro a registrar.
+*4. El administrador presiona el botón 'Registrar Automóvil'.
+*5. El sistema registra la información ingresada en la base de datos.
+*6. El sistema avisa al administrador que el automóvil fue registrado exitosamente.
+*7. El caso de uso finaliza.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*2.1. El administrador sale de la pestaña. El caso de uso finaliza.
+*2.2. El administrador introduce en algún campo un formato inválido o lo deja en blanco, el sistema muestra un mensaje de error debajo de cada campo.
+|-
+|-
+
+|}
+
+==='''VA_CU_BO_05_03: Modificar  Automóvil'''===
+{| 
+!Caso de uso
+|Modificar  Automóvil
+|- 
+!Código
+|VA_CU_BO_05_03
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe haber iniciado sesión como administrador de automóviles en el sistema.
+|-
+!Condición Final del Éxito
+|El Administrador podrá modificar un automóvil seleccionado.
+|-
+!Condición Final de Fallo
+|El Administrador no podrá modificar un automóvil seleccionado.
+|-
+!Actor Primario
+|Administrador del sistema
+|-
+!Disparador
+|El Administrador presiona el botón 'modificar'
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El administrador presiona el botón 'Lista y detalle de autos' en el sidebar.
+*2. El sistema muestra los campos a llenar para hacer la búsqueda del carro a modificar.
+*3. El administrador selecciona e ingresa los datos para buscar el carro, siempre poniendo como mínimo la ciudad.
+*4. El administrador presiona el botón 'Llenar lista'.
+*5. El sistema llena la tabla de abajo con el o los carros que satisfacen el criterio de búsqueda especificado.
+*6. El administrador oprime el botón que representa modificar que aparece al final de la fila que tiene la información del carro que desea modificar.
+*7. El sistema muestra la pantalla de modificar automóviles, que el usuario usara para llenar los campos que quiera cambiar.
+*8 El administrador presiona el botón de 'Modificar Automóvil'.
+*9 El sistema envía un mensaje de éxito indicando que el automóvil se modificó con éxito. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*2.1. El administrador sale de la pestaña. El caso de uso finaliza.
+*7.1. El usuario introduce en algún campo un formato inválido o lo deja en blanco, el sistema muestra un mensaje de error debajo de cada campo.
+|-
+|-
+
+
+|}
+
+==='''VA_CU_BO_05_04: Eliminar Automóvil'''===
+{| 
+!Caso de uso
+|Eliminar Automóvil
+|- 
+!Código
+|VA_CU_BO_05_04
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe haber iniciado sesión como administrador de automóviles en el sistema.
+|-
+!Condición Final del Éxito
+|El Administrador podrá eliminar un automóvil seleccionado.
+|-
+!Condición Final de Fallo
+|El Administrador no podrá eliminar un automóvil seleccionado.
+|-
+!Actor Primario
+|Administrador del sistema
+|-
+!Disparador
+|El Administrador presiona el botón 'eliminar'
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El administrador presiona el botón 'Lista y detalle de autos' en el sidebar.
+*2. El sistema muestra los campos a llenar para hacer la búsqueda del carro a modificar.
+*3. El administrador selecciona e ingresa los datos para buscar el carro, siempre poniendo como mínimo la ciudad.
+*4. El administrador presiona el botón 'Llenar lista'.
+*5. El sistema llena la tabla de abajo con el o los carros que satisfacen el criterio de búsqueda especificado.
+*6. El administrador oprime el botón que representa eliminar que aparece al final de la fila que tiene la información del carro que desea modificar.
+*7. El sistema muestra un aviso de pregunta de si el administrador quiere eliminar el automóvil o nó.
+*8 El administrador presiona el botón de 'Si, estoy seguro'. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*2.1. El administrador sale de la pestaña. El caso de uso finaliza.
+*7.1. El administrador oprime el botón de 'No, cancelar'.
+|-
+|-
+
+
+|}
