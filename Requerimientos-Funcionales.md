@@ -19,6 +19,15 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | VA_RF_BO_02_07 | El Sistema Deberá Permitir Eliminar un Usuario Empleado. | Media |
 
 
+### Módulo 5 : Gestión de automóviles por ciudad.
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| VA_RF_BO_05_01 | El Sistema Deberá Permitir la Consulta de los Automóviles| Alta |
+| VA_RF_BO_05_02 | El Sistema Deberá Permitir Crear un Automovil| Alta |
+| VA_RF_BO_05_03 | El Sistema Deberá Permitir Modificar un Automovil| Alta |
+| VA_RF_BO_05_04 | El Sistema Deberá Permitir Eliminar un Automovil| Media |
+
+
 ### Módulo 6 : Gestión de hoteles por ciudad.
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
