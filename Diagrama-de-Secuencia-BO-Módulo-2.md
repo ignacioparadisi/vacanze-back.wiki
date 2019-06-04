@@ -13,3 +13,6 @@
 ## Va_CU_BO_02_05: Listar Empleados
 
 ![Listar Empleados](https://imgur.com/GEbWjhM.jpg)
+
+## Caso de uso
+![Eliminar Usuario](https://imgur.com/inds7l8.jpg)
