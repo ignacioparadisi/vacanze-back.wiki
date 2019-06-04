@@ -10,6 +10,6 @@
 
 ![Modificar Usuario](https://i.imgur.com/nflhsi3.png)
 
-## Casos de uso
+## Va_CU_BO_02_05: Listar Empleados
 
 ![Listar Empleados](https://imgur.com/GEbWjhM.jpg)
