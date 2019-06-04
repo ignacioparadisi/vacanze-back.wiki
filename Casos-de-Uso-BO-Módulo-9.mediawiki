@@ -64,11 +64,11 @@ Actor primario: Cliente, Reclamo y Administrador |-
 2: El usuario no envía los datos
 2.2 El caso de uso termina
 |-
-|-
 
 |}
-{
-!Caso de Uso
+Caso de uso: Va_CU_BO_09_03-Modiicar Reclamo 
+{| 
+!Caso de uso
 |Modificar reclamo
 |-
 !Código
