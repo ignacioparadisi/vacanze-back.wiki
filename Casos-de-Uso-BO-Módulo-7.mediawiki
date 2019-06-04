@@ -210,8 +210,8 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2.1. El administrador selecciona la opción “Cancelar”.Se termina el caso de uso.<br/>
-3.1. Si ocurre un error eliminando, el sistema presenta un mensaje "Error al Eliminar Restaurante".<br/>
+2.1. El administrador selecciona la opción “Cancelar”. Se termina el caso de uso.<br/>
+3.1. Si ocurre un error eliminando, el sistema presenta un mensaje diciendo "Error al Eliminar Restaurante".<br/>
 |-
 |}
 
