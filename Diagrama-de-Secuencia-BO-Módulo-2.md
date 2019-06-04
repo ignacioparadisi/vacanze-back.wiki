@@ -8,4 +8,4 @@
 
 ## Va_CU_BO_02_03: Modificar Perfil de Usuario
 
-![Modificar Usuario](https://i.imgur.com/Ln2lLE4.png)
+![Modificar Usuario](https://i.imgur.com/nflhsi3.png)
