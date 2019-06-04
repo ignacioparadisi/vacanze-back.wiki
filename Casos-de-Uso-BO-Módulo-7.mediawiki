@@ -93,10 +93,10 @@
 |}
 
 
-==='''VA_CU_BO_07_03: Consultar Restaurantes'''===
+==='''VA_CU_BO_07_03: Consultar Restaurante'''===
 {|
 !Caso de Uso
-|Consultar Restaurantes
+|Consultar Restaurante
 |-
 !Código
 |VA_CU_BO_07_03 
