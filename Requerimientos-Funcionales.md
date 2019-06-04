@@ -83,3 +83,11 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | VA_RF_FO_06_02 | El Sistema Deberá Permitir realizar la reserva de una habitación| Alta |
 | VA_RF_FO_06_03 | El Sistema Deberá Permitir visualizar las reservas realizadas| Alta |
 | VA_RF_FO_06_04 | El Sistema Deberá Permitir editar o eliminar las reservas realizadas| Alta |
+
+### Módulo 7 : Gestión de reserva de restaurantes.
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| VA_RF_FO_07_01 | El Sistema Deberá Permitir buscar restaurantes por país, ciudad y fecha | Alta |
+| VA_RF_FO_07_02 | El Sistema Deberá Permitir realizar la reserva de un restaurantes| Alta |
+| VA_RF_FO_07_03 | El Sistema Deberá Permitir visualizar las reservas de restaurantes realizadas| Alta |
+| VA_RF_FO_07_04 | El Sistema Deberá Permitir editar o eliminar las reservas de restaurantes realizadas| Alta |.
