@@ -21,9 +21,7 @@
 
 ## Documento DAS
 
-* [Representación Arquitectónica](https://github.com/ignacioparadisi/vacanze-back/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica)
 * [Metas de la Arquitectura y Restricciones](https://github.com/ignacioparadisi/vacanze-back/wiki/Metas-de-la-Arquitectura-y-Restricciones)
-* [Vista Lógica](https://github.com/ignacioparadisi/vacanze-back/wiki/Vista-L%C3%B3gica)
 * [Diagrama ER](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-ER)
 * [Diagrama de Clases](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-de-Clases)
 * [Diagrama de Secuencia](https://github.com/ignacioparadisi/vacanze-back/wiki/Diagrama-de-Secuencia)
