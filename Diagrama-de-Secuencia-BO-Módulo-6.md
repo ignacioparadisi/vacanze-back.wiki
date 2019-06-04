@@ -1,6 +1,8 @@
 ## Va_CU_BO_06_01: Registrar Hotel
 ![Agregar hotel](https://imgur.com/aQhvKk1.jpg)
 ## Va_CU_BO_06_02: Modificar Hotel
+Este caso de uso cubre también `VA_CU_BO_06_06 (Activar Hotel)` y `VA_CU_BO_06_07 (Desactivar Hotel)`, enviando únicamente el campo `isActive` en `dataToUpdate`.
+
 ![Modificar hotel](https://imgur.com/OjVKqHe.jpg)
 ## Va_CU_BO_06_03: Consultar Hoteles y Va_CU_BO_06_04: Consular hoteles por país y ciudad
 ![Consultar hotel](https://imgur.com/3luz87P.jpg)
