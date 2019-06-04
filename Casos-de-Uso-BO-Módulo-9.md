@@ -1,5 +1,12 @@
-Caso de uso: Va_CU_BO_09_01: Agregar Reclamo 
----------------------------------------------------- 
+=='''Modulo 9: Módulo para la gestión de Reclamos de perdidas de equipaje.'''==
+{| 
+!Caso de uso
+|Agregar un reclamo
+|- 
+!Código
+|Va_CU_BO_09_01
+|- 
+
 |INFORMACION CARACTERISTICA| 
 |recondiciones: el usuario debe tener un equipaje extraviado| 
 |Condición final de éxito: Hacer el reclamo de su equipaje extraviado| 
