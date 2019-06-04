@@ -7,7 +7,7 @@
 |Va_CU_BO_09_01
 |- 
 |INFORMACION CARACTERISTICA| 
-|recondiciones: el usuario debe tener un equipaje extraviado| 
+|precondiciones: el usuario debe tener un equipaje extraviado| 
 |Condición final de éxito: Hacer el reclamo de su equipaje extraviado| 
 |Condición final de fallo: No reclama su equipaje perdido |
 |Actor primario: Cliente |-
@@ -106,6 +106,37 @@ Caso de uso: Va_CU_BO_09_03-Modiicar Reclamo
 El administrador puede seleccionar la opción “cancelar” y devolverse a la pantalla anterior.<br/>
 El sistema puede encontrar errores al almacenar, en dado caso se presenta un mensaje por cada error y su causa.<br/>
 
+|-
+|}
+Caso de uso: Va_CU_BO_09_04- Consultar Reclamo 
+{| 
+!Caso de uso
+|Consultar un reclamo
+|- 
+!Código
+|Va_CU_BO_09_04
+|- 
+|INFORMACION CARACTERISTICA| 
+|precondiciones: el usuario debe tener un una reserva de vuelo o de crucero| 
+|Condición final de éxito: Consultar su reclamo de equipaje| 
+|Condición final de fallo: No Consulta su reclamo de equipaje|
+|Actor primario: Cliente |-
+!Disparador
+| se selecciona buscar reclamo ||-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+1: El usuario consulta su reclamo por su documento de identidad 
+2: El sistema manda una peticion con los datos 
+3: El sistema valida los datos y le responde con error si no existe esa consulta
+4: El sistema le envía al servicio web los datos
+5:El sistema procesara la respuesta del servicio web y mostrara un mensaje al usuario
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1: el equipaje no existe
+1.2 el caso de uso termina
 |-
 
 |}
