@@ -117,7 +117,7 @@ Caso de uso: Va_CU_BO_09_04- Consultar Reclamo
 |Va_CU_BO_09_04
 |- 
 |INFORMACION CARACTERISTICA| 
-|precondiciones: el usuario debe tener un una reserva de vuelo o de crucero| 
+|precondiciones: el usuario debe tener un una reserva de vuelo o de crucero y un equipaje asociado| 
 |Condición final de éxito: Consultar su reclamo de equipaje| 
 |Condición final de fallo: No Consulta su reclamo de equipaje|
 |Actor primario: Cliente |-
@@ -127,6 +127,37 @@ Caso de uso: Va_CU_BO_09_04- Consultar Reclamo
 |-
 |colspan="2"|
 1: El usuario consulta su reclamo por su documento de identidad 
+2: El sistema manda una peticion con los datos 
+3: El sistema valida los datos y le responde con error si no existe esa consulta
+4: El sistema le envía al servicio web los datos
+5:El sistema procesara la respuesta del servicio web y mostrara un mensaje al usuario
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1: el equipaje no existe
+1.2 el caso de uso termina
+|-
+|}
+Caso de uso: Va_CU_BO_09_05- Consultar equipaje
+{| 
+!Caso de uso
+|Consultar un equipaje
+|- 
+!Código
+|Va_CU_BO_09_05
+|- 
+|INFORMACION CARACTERISTICA| 
+|precondiciones: el usuario debe tener un una reserva de vuelo o de crucero| 
+|Condición final de éxito: Consultar su equipaje| 
+|Condición final de fallo: No Consulta su equipaje|
+|Actor primario: Cliente |-
+!Disparador
+| se selecciona buscar reclamo ||-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+1: El usuario consulta su rquipaje por su documento de identidad o por el serial 
 2: El sistema manda una peticion con los datos 
 3: El sistema valida los datos y le responde con error si no existe esa consulta
 4: El sistema le envía al servicio web los datos
