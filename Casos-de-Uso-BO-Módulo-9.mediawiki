@@ -91,21 +91,21 @@ Caso de uso: Va_CU_BO_09_03-Modiicar Reclamo
 |Administrador.
 |-
 !Disparador
-|El administrador selecciona la opción de actualizar estatus de reclamo.
-|-
+|El administrador selecciona la opción de actualizar estatus de reclamo.|-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#El administrador selecciona la opción de actualizar reclamo.
-#El sistema presenta el formulario de edición con la información almacenada para modificar el cada campo y dos opciones “guardar” y “cancelar” en forma de botón.
-#El administrador presiona el botón “guardar”.
-#El sistema valida los datos obtenidos y los almacena.
-#El sistema presenta el mensaje de "status modificado exitosamente”.
+1: El usuario selecciona actualizar estatus
+2: El usuario le da click en modificar
+3: El sistema le envía al servicio web los datos
+4:El sistema procesara la respuesta del servicio web y mostrara un mensaje al usuario
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
 El administrador puede seleccionar la opción “cancelar” y devolverse a la pantalla anterior.<br/>
 El sistema puede encontrar errores al almacenar, en dado caso se presenta un mensaje por cada error y su causa.<br/>
+
 |-
+
 |}
