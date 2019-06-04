@@ -14,5 +14,5 @@
 
 ![Listar Empleados](https://imgur.com/GEbWjhM.jpg)
 
-## Caso de uso
+## VA_CU_BO_02_07: Eliminar Usuario Empleado
 ![Eliminar Usuario](https://imgur.com/inds7l8.jpg)
