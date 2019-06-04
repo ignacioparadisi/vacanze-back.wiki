@@ -1,6 +1,6 @@
 ## Va_CU_BO_02_01: Registrar Usuario Cliente y Va_CU_BO_02_04: Crear Usuario Empleado
 
-![Agregar usuario](https://imgur.com/oVo0jhV.jpg)
+![Agregar usuario](https://imgur.com/mjMPyUc.jpg)
 
 ## Va_CU_BO_02_02: Revisar Perfil de Usuario
 
