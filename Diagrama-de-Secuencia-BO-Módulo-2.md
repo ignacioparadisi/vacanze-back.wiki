@@ -6,6 +6,6 @@
 
 ![Consultar Usuario](https://i.imgur.com/DHzkSLL.png)
 
-## Va_CU_BO_02_03: Modificar Perfil de Usuario
+## Va_CU_BO_02_03: Modificar Perfil de Usuario y VA_CU_BO_02_06: Modificar Usuario Empleado
 
 ![Modificar Usuario](https://i.imgur.com/nflhsi3.png)
