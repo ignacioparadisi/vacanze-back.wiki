@@ -1,5 +1,5 @@
-=='''Modulo 14: Módulo para la gestión de reserva de restaurantes.'''==
-==='''VA_CU_FO_14_01: Reservar Restaurante'''===
+=='''Modulo 7: Módulo para la gestión de reserva de restaurantes.'''==
+==='''VA_CU_FO_7_01: Reservar Restaurante'''===
 {|
 !Caso de uso	
 |Reservar Restaurante
