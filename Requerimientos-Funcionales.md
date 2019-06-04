@@ -28,6 +28,15 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | VA_RF_BO_06_04 | El Sistema Deberá Permitir Eliminar un Hotel | Media |
 
 
+### Módulo 7 : Gestión de restaurantes por ciudad.
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| VA_RF_BO_07_01 | El Sistema Deberá Permitir Consultar los Restaurantes | Alta |
+| VA_RF_BO_07_02 | El Sistema Deberá Permitir Crear un Restaurante | Alta |
+| VA_RF_BO_07_03 | El Sistema Deberá Permitir Modificar un Restaurante | Alta |
+| VA_RF_BO_07_04 | El Sistema Deberá Permitir Eliminar un Restaurante | Media |
+
+
 ### Módulo 8 : Gestión de cruceros por ciudad.
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
