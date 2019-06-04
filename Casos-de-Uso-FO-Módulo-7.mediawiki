@@ -1,11 +1,11 @@
 =='''Modulo 7: Módulo para la gestión de reserva de restaurantes.'''==
-==='''VA_CU_FO_7_01: Reservar Restaurante'''===
+==='''VA_CU_FO_07_01: Reservar Restaurante'''===
 {|
 !Caso de uso	
 |Reservar Restaurante
 |-
 !Código
-|VA_CU_FO_14_01
+|VA_CU_FO_07_01
 |-
 !colspan="2"|Precondiciones
 |-
