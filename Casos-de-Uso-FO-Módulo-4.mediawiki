@@ -87,15 +87,10 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*2.1. El usuario presiona la opción cambiar reservación. 
-*2.1.1. Cambia los datos de la reservación (fechas, ruta comercial y pasajeros).
-*2.1.2. El sistema valida los nuevos datos obtenidos.
-*2.1.3. Se devuelve el mensaje de confirmación "Reserva de vuelo modificada".
+*2.1. El usuario presiona eliminar reservación. 
+*2.1.1. Se muestra un mensaje de confirmación preguntando si desea eliminar.
+*2.1.2. Se elimina la reserva del vuelo, mostrando un mensaje de confirmación.
 *2.1.3. El caso de uso continua.
-*2.2. El usuario presiona cancelar reservación. 
-*2.2.1. Se muestra un mensaje de confirmación preguntando si desea cancelar.
-*2.2.2. Se cancela la reserva del vuelo, mostrando un mensaje de confirmación.
-*2.2.3. El caso de uso continua.
 |-
 |-
 
