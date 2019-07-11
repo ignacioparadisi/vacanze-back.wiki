@@ -1,0 +1,94 @@
+=='''Modulo 3: Módulo para la gestión de aviones, sus caracteristicas y rutas comerciales.'''==
+
+==='''VA_CU_BO_03_01: Registrar Avión'''===
+{| 
+!Caso de uso
+|Registrar Avión
+|- 
+!Código
+|VA_CU_BO_03_01
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe iniciar sesión en el sistema Vacanze.
+|-
+!Condición Final del Éxito
+|El usuario registró el avión en el sistema.
+|-
+!Condición Final de Fallo
+|El usuario no logró registrar el avión en el sistema.
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|El usuario presiona Registrar Avión.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario presiona Registrar Avión.
+*2. El sistema pide los siguientes datos:(Tipo de Avión, Capacidad, Ruta Comercial, entre otros datos) 
+*3. El sistema valida los datos requeridos.
+*4. Muestra por pantalla los datos del avión a registrar.
+*5. El usuario presiona el botón Registrar.
+*6. Se devuelve el mensaje de confirmación "Se registro el avión con éxito". 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*2.1. El usuario no suministra la información en los campos requeridos. 
+*2.1.1. Se muestra un mensaje de error.
+*2.1.2. El caso de uso continua.
+*5.1 El usuario presiona el botón Cancelar.
+*5.1.1. El caso de uso termina.
+|-
+|-
+
+|}
+
+==='''VA_CU_BO_03_02: Consultar Avión'''===
+{| 
+!Caso de uso
+|Consultar Avión
+|- 
+!Código
+|VA_CU_BO_03_02
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+*1. El usuario debe iniciar sesión en el sistema Vacanze.
+|-
+!Condición Final del Éxito
+|El usuario observa por pantalla, toda la lista de aviones registrados, sea por características o rutas.
+|-
+!Condición Final de Fallo
+|El usuario recibe un mensaje que indica "Error en la consulta de aviones".
+|-
+!Actor Primario
+|Usuario del sistema.
+|-
+!Disparador
+|El usuario presiona Consultar Avión.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+*1. El usuario presiona Consultar Avión.
+*2. El sistema genera por pantalla una lista de todos los aviones que están registrados. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+*2.1. El usuario presiona Consultar por Características. 
+*2.1.1. El usuario indica las características especificas del avión.
+*2.1.2. Presiona el botón Buscar.
+*2.1.3. Muestra una lista de aviones con las características descritas por el usuario.
+*2.1.3. El caso de uso continua.
+|-
+|-
+
+
+|}
