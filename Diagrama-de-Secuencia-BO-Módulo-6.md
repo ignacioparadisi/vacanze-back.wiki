@@ -1,5 +1,5 @@
 ## VA_CU_BO_06_01: Registrar Hotel
-![Agregar hotel](https://imgur.com/aQhvKk1.jpg)
+![Agregar hotel](https://user-images.githubusercontent.com/32315988/61015242-ae67d280-a358-11e9-965a-d66c29b7a011.jpg)
 
 ## VA_CU_BO_06_02: Modificar Hotel
 Este caso de uso cubre también `VA_CU_BO_06_06 (Activar Hotel)` y `VA_CU_BO_06_07 (Desactivar Hotel)`, enviando únicamente el campo `isActive` en `dataToUpdate`.
