@@ -14,7 +14,7 @@
 ![Eliminar Cruceros](https://i.imgur.com/c772v3O.png)
 
 ## VA_CU_BO_08_06: Consultar Escala
-![Consultar Escala]()
+![Consultar Escala](https://i.imgur.com/tdNWUgf.png)
 
 ## Diagrama de Secuencia para _Agregar ruta_ ![](https://user-images.githubusercontent.com/25205116/58836510-fba0a800-8626-11e9-8538-ee6f09399861.png)
 
