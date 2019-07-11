@@ -77,7 +77,7 @@
 |-
 |colspan="2"|
 *1. El usuario presiona Listado de Vuelos.
-*2. El sistema genera por pantalla una lista de todos los aviones que están registrados. 
+*2. El sistema genera por pantalla una lista de todos los vuelos que están registrados. 
 |-
 !colspan="2"|Extensiones
 |-
