@@ -16,6 +16,7 @@
 ## VA_CU_BO_08_06: Consultar Escala
 ![Consultar Escala](https://i.imgur.com/tdNWUgf.png)
 
-## Diagrama de Secuencia para _Agregar ruta_ ![](https://user-images.githubusercontent.com/25205116/58836510-fba0a800-8626-11e9-8538-ee6f09399861.png)
+## VA_CU_BO_08_06: Crear Escala
+![Crear Escala]()
 
 ## Diagrama de Secuencia para _Eliminar ruta_ ![](https://user-images.githubusercontent.com/25205116/58836558-1a9f3a00-8627-11e9-8081-d6aae38889b7.png)
