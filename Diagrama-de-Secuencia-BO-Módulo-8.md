@@ -5,7 +5,7 @@
 ![Consultar Cruceros por ID](https://i.imgur.com/fKssak8.png)
 
 ## VA_CU_BO_08_03: Crear Cruceros
-![Crear Cruceros](https://i.imgur.com/lin3OfZ.png)
+![Crear Cruceros](https://i.imgur.com/5X8F11Q.png)
 
 ## Diagrama de Secuencia para _Modificar barco_ ![](https://user-images.githubusercontent.com/25205116/58835762-d14deb00-8624-11e9-84e5-9012e9c288bc.png)
 
