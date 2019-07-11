@@ -6,7 +6,7 @@ Este caso de uso también incluye `VA_CU_BO_07_06 (Cambiar Estado de un Restaura
 ![Modificar Restaurante](https://user-images.githubusercontent.com/25205116/61021504-c860df80-a36f-11e9-9e90-f1e92666c241.png)
 
 ## VA_CU_BO_07_03: Consultar Restaurante
-![Consultar Restaurante](https://i.imgur.com/vQnkYyP.png)
+![Consultar Restaurante](https://user-images.githubusercontent.com/25205116/61021934-88026100-a371-11e9-817f-3ec8958fe0c9.png)
 
 ## VA_CU_BO_07_04: Consultar Restaurante por País y por Ciudad
 ![Consultar Restaurante por País y por Ciudad](https://user-images.githubusercontent.com/25205116/61021537-f514f700-a36f-11e9-96e7-2959b1b26dcd.png)
