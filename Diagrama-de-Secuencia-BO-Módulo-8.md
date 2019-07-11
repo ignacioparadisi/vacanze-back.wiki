@@ -7,7 +7,8 @@
 ## VA_CU_BO_08_03: Crear Cruceros
 ![Crear Cruceros](https://i.imgur.com/5X8F11Q.png)
 
-## Diagrama de Secuencia para _Modificar barco_ ![](https://user-images.githubusercontent.com/25205116/58835762-d14deb00-8624-11e9-84e5-9012e9c288bc.png)
+## VA_CU_BO_08_03: Actualizar Cruceros
+![Actualizar Cruceros]()
 
 ## Diagrama de Secuencia para _Eliminar barco_ ![](https://user-images.githubusercontent.com/25205116/58835894-330e5500-8625-11e9-849d-b22c94c70f9b.png)
 
