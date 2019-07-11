@@ -14,26 +14,26 @@
 *1. El usuario debe iniciar sesión en el sistema Vacanze.
 |-
 !Condición Final del Éxito
-|El usuario registró el avión en el sistema.
+|El usuario registró el vuelo en el sistema.
 |-
 !Condición Final de Fallo
-|El usuario no logró registrar el avión en el sistema.
+|El usuario no logró registrar el vuelo en el sistema.
 |-
 !Actor Primario
 |Usuario del sistema.
 |-
 !Disparador
-|El usuario presiona Registrar Avión.
+|El usuario presiona Creación de Vuelos.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-*1. El usuario presiona Registrar Avión.
-*2. El sistema pide los siguientes datos:(Tipo de Avión, Capacidad, Ruta Comercial, entre otros datos) 
+*1. El usuario presiona Creación de Vuelos.
+*2. El sistema pide los siguientes datos:(Origen, Destino, Fechas de llegada y Salida, Avión y Precio) 
 *3. El sistema valida los datos requeridos.
-*4. Muestra por pantalla los datos del avión a registrar.
-*5. El usuario presiona el botón Registrar.
-*6. Se devuelve el mensaje de confirmación "Se registro el avión con éxito". 
+*4. Muestra por pantalla los datos del vuelo a crear.
+*5. El usuario presiona el botón Crear Vuelo.
+*6. Se devuelve el mensaje de confirmación "Se registro el vuelo con éxito". 
 |-
 !colspan="2"|Extensiones
 |-
@@ -62,21 +62,21 @@
 *1. El usuario debe iniciar sesión en el sistema Vacanze.
 |-
 !Condición Final del Éxito
-|El usuario observa por pantalla, toda la lista de aviones registrados, sea por características o rutas.
+|El usuario observa por pantalla, toda la lista de vuelos creados.
 |-
 !Condición Final de Fallo
-|El usuario recibe un mensaje que indica "Error en la consulta de aviones".
+|El usuario recibe un mensaje que indica "Error en la consulta de vuelos".
 |-
 !Actor Primario
 |Usuario del sistema.
 |-
 !Disparador
-|El usuario presiona Consultar Avión.
+|El usuario presiona Listado de Vuelos.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-*1. El usuario presiona Consultar Avión.
+*1. El usuario presiona Listado de Vuelos.
 *2. El sistema genera por pantalla una lista de todos los aviones que están registrados. 
 |-
 !colspan="2"|Extensiones
