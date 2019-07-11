@@ -1,1 +1,1 @@
-![VA-CU-FO-12](http://i65.tinypic.com/2ccv0uq.png)
+![VA-CU-BO-03](http://i66.tinypic.com/35btn2x.png)
