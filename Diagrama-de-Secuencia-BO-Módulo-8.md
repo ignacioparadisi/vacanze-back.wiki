@@ -2,7 +2,7 @@
 ![Consultar Cruceros](https://i.imgur.com/nT3kQmv.jpg)
 
 ## VA_CU_BO_08_02: Consultar Cruceros por ID
-![Consultar Cruceros por ID](https://i.imgur.com/C4OpIgy.png)
+![Consultar Cruceros por ID](https://i.imgur.com/fKssak8.png)
 
 ## VA_CU_BO_08_03: Crear Cruceros
 ![Crear Cruceros](https://i.imgur.com/lin3OfZ.png)
