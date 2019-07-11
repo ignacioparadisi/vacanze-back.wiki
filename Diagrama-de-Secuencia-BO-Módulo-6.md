@@ -4,9 +4,9 @@
 ## VA_CU_BO_06_02: Modificar Hotel
 Este caso de uso cubre también `VA_CU_BO_06_06 (Activar Hotel)` y `VA_CU_BO_06_07 (Desactivar Hotel)`, enviando únicamente el campo `isActive` en `dataToUpdate`.
 
-![Modificar hotel](https://imgur.com/OjVKqHe.jpg)
+![Modificar hotel](https://user-images.githubusercontent.com/32315988/61015298-f1c24100-a358-11e9-82ad-6d2438ca5f06.jpg)
 ## VA_CU_BO_06_03: Consultar Hoteles y Va_CU_BO_06_04: Consular hoteles por país y ciudad
 ![Consultar hotel](https://imgur.com/3luz87P.jpg)
 
 ## VA_CU_BO_06_05: Eliminar Hotel
-![Eliminar hotel](https://imgur.com/qSaYejT.jpg)
+![Eliminar hotel](https://user-images.githubusercontent.com/32315988/61015309-0acaf200-a359-11e9-8a5e-8140af53000a.jpg)
