@@ -82,10 +82,14 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*2.1. El usuario presiona modificar vuelo. 
+*2.1. El usuario presiona el botón modificar vuelo. 
 *2.1.1. El sistema pide los siguientes datos:(Origen, Destino, Fechas de llegada y Salida, Avión y Precio).
-*2.1.2. El usuario presiona el botón Modificar y devuelve mensaje de éxito.
+*2.1.2. El usuario presiona Aceptar y devuelve mensaje de éxito.
 *2.1.3. El caso de uso continua.
+*2.2. El usuario presiona eliminar vuelo. 
+*2.2.1. Se muestra un mensaje de confirmación preguntando si desea eliminar.
+*2.2.2. Se elimina el vuelo, mostrando un mensaje de confirmación.
+*2.2.3. El caso de uso continua.
 |-
 |-
 
