@@ -1,9 +1,9 @@
 =='''Modulo 3: Módulo para la gestión de aviones, sus características y sus rutas comerciales.'''==
 
-==='''VA_CU_BO_03_01: Registrar Avión'''===
+==='''VA_CU_BO_03_01: Registrar Vuelo'''===
 {| 
 !Caso de uso
-|Registrar Avión
+|Registrar Vuelo
 |- 
 !Código
 |VA_CU_BO_03_01
@@ -48,10 +48,10 @@
 
 |}
 
-==='''VA_CU_BO_03_02: Consultar Avión'''===
+==='''VA_CU_BO_03_02: Consultar Vuelo'''===
 {| 
 !Caso de uso
-|Consultar Avión
+|Consultar Vuelo
 |- 
 !Código
 |VA_CU_BO_03_02
