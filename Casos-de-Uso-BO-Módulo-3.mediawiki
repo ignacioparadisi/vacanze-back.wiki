@@ -1,4 +1,4 @@
-=='''Modulo 3: Módulo para la gestión de aviones, sus caracteristicas y rutas comerciales.'''==
+=='''Modulo 3: Módulo para la gestión de aviones, sus características y sus rutas comerciales.'''==
 
 ==='''VA_CU_BO_03_01: Registrar Avión'''===
 {| 
@@ -82,11 +82,16 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*2.1. El usuario presiona Consultar por Características. 
-*2.1.1. El usuario indica las características especificas del avión.
-*2.1.2. Presiona el botón Buscar.
-*2.1.3. Muestra una lista de aviones con las características descritas por el usuario.
-*2.1.3. El caso de uso continua.
+*1.1. El usuario presiona Consultar por Características. 
+*1.1.1. El usuario indica las características especificas del avión.
+*1.1.2. Presiona el botón Buscar.
+*1.1.3. Muestra una lista de aviones con las características descritas por el usuario.
+*1.1.4. El caso de uso continua.
+*1.2. El usuario presiona Consultar por Ruta Comercial. 
+*1.2.1. El usuario indica las características especificas del avión.
+*1.2.2. Presiona el botón Buscar.
+*1.2.3. Muestra una lista de aviones con la ruta descrita por el usuario.
+*1.2.4. El caso de uso continua.
 |-
 |-
 
