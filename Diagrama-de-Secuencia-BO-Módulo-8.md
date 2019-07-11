@@ -11,9 +11,10 @@
 ![Modificar Cruceros](https://i.imgur.com/3qxwbwT.png)
 
 ## VA_CU_BO_08_05: Eliminar Cruceros
-![Eliminar Cruceros]()
+![Eliminar Cruceros](https://i.imgur.com/c772v3O.png)
 
-## Diagrama de Secuencia para _Consultar rutas por barco_ ![](https://user-images.githubusercontent.com/25205116/58836369-a19fe280-8626-11e9-8ccc-aa067cbcc80e.png)
+## VA_CU_BO_08_06: Consultar Escala
+![Consultar Escala]()
 
 ## Diagrama de Secuencia para _Agregar ruta_ ![](https://user-images.githubusercontent.com/25205116/58836510-fba0a800-8626-11e9-8538-ee6f09399861.png)
 
