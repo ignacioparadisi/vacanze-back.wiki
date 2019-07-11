@@ -4,7 +4,8 @@
 ## VA_CU_BO_08_02: Consultar Cruceros por ID
 ![Consultar Cruceros por ID](https://i.imgur.com/C4OpIgy.png)
 
-## Diagrama de Secuencia para _Inhabilitar barco_ ![](https://user-images.githubusercontent.com/25205116/58835248-75369700-8623-11e9-803d-7687ed2be621.png)
+## VA_CU_BO_08_03: Crear Cruceros
+![Crear Cruceros](https://i.imgur.com/lin3OfZ.png)
 
 ## Diagrama de Secuencia para _Modificar barco_ ![](https://user-images.githubusercontent.com/25205116/58835762-d14deb00-8624-11e9-84e5-9012e9c288bc.png)
 
