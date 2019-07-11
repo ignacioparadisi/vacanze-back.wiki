@@ -20,4 +20,4 @@
 ![Crear Escala](https://i.imgur.com/Dx5TSI6.png)
 
 ## VA_CU_BO_08_08: Eliminar Escala
-![Eliminar Escala]()
+![Eliminar Escala](https://i.imgur.com/tc3l2QB.png)
