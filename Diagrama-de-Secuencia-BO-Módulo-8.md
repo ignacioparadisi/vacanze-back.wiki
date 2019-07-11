@@ -1,5 +1,5 @@
 ## VA_CU_BO_08_01: Consultar Cruceros
-![Consultar Cruceros](https://i.imgur.com/nT3kQmv.jpg)
+![Consultar Cruceros](https://i.imgur.com/Nliqiy9.png)
 
 ## VA_CU_BO_08_02: Consultar Cruceros por ID
 ![Consultar Cruceros por ID](https://i.imgur.com/fKssak8.png)
